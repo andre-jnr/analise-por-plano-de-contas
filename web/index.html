@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pagamentos por plano de contas</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <aside class="lateral" aria-label="Menu">
+    <div class="marca">
+      <span class="marca-icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 19V9h3v10H4Zm6.5 0V5h3v14h-3ZM17 19v-7h3v7h-3Z"/></svg>
+      </span>
+      <div>
+        <strong>Análise de custos</strong>
+        <small id="unidade-nome">…</small>
+      </div>
+    </div>
+    <nav>
+      <a href="#visao" class="nav-item" data-aba="visao">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4V4Zm9 0h7v4h-7V4ZM4 13h7v7H4v-7Zm9-3h7v10h-7V10Z"/></svg><span>Visão geral</span></a>
+      <a href="#pagamentos" class="nav-item" data-aba="pagamentos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2H4V5Zm0 6h16v2H4v-2Zm0 6h16v2H4v-2Z"/></svg><span>Pagamentos</span></a>
+      <a href="#resumo" class="nav-item" data-aba="resumo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5V3Zm2 2v14h10V8h-3V5H7Zm2 6h6v2H9v-2Zm0 4h6v2H9v-2Z"/></svg><span>Resumo por conta</span></a>
+      <a href="#apagar" class="nav-item" data-aba="apagar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3v17H4V4h3V2Zm11 8H6v9h12v-9Zm-9 2h2v2H9v-2Zm4 0h2v2h-2v-2Z"/></svg><span>Pagas e a pagar</span></a>
+      <a href="#evolucao" class="nav-item" data-aba="evolucao">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 7-7v4h2V4h-8v2h4l-5 5-4-4-7.4 7.4L3 17Z"/></svg><span>Evolução mensal</span></a>
+      <a href="#semanal" class="nav-item" data-aba="semanal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h2v10H4Zm4 0V6h2v14H8Zm4 0v-8h2v8h-2Zm4 0V4h2v16h-2Z"/></svg><span>Semanal</span></a>
+      <a href="#fornecedores" class="nav-item" data-aba="fornecedores">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7 12 3l9 4v2H3V7Zm2 4h2v7H5v-7Zm4 0h2v7H9v-7Zm4 0h2v7h-2v-7Zm4 0h2v7h-2v-7ZM3 20h18v2H3v-2Z"/></svg><span>Fornecedores</span></a>
+    </nav>
+    <div class="lateral-rodape">
+      <button type="button" id="btn-tema" class="btn-tema">
+        <svg class="ic-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.3A8 8 0 0 1 8.7 4 8 8 0 1 0 20 15.3Z"/></svg>
+        <svg class="ic-sol" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10ZM11 1h2v3h-2V1Zm0 19h2v3h-2v-3ZM1 11h3v2H1v-2Zm19 0h3v2h-3v-2ZM4.2 2.8l2.1 2.1-1.4 1.4-2.1-2.1 1.4-1.4Zm13.4 13.4 2.1 2.1-1.4 1.4-2.1-2.1 1.4-1.4ZM2.8 19.8l2.1-2.1 1.4 1.4-2.1 2.1-1.4-1.4ZM16.2 6.3l2.1-2.1 1.4 1.4-2.1 2.1-1.4-1.4Z"/></svg>
+        <span>Tema</span>
+      </button>
+      <span id="atualizado" class="atualizado"></span>
+    </div>
+  </aside>
+
+  <main class="principal">
+    <header class="topo">
+      <div class="topo-titulo">
+        <button type="button" id="menu-lateral" class="btn-menu" aria-label="Abrir o menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6Zm0 5h18v2H3v-2Zm0 5h18v2H3v-2Z"/></svg>
+        </button>
+        <div>
+          <h1 id="titulo-aba">Visão geral</h1>
+          <p id="subtitulo-plano">Carregando…</p>
+        </div>
+      </div>
+      <form id="form-periodo" class="topo-filtros">
+        <label id="campo-unidade" class="campo" hidden>Unidade
+          <select id="unidade"></select>
+        </label>
+        <label class="campo">De
+          <input type="month" id="mes-inicio" required>
+        </label>
+        <label class="campo">Até
+          <input type="month" id="mes-fim" required>
+        </label>
+        <div class="atalhos" role="group" aria-label="Períodos prontos">
+          <button type="button" data-atalho="3">3 meses</button>
+          <button type="button" data-atalho="6">6 meses</button>
+          <button type="button" data-atalho="12">12 meses</button>
+          <button type="button" data-atalho="ano">Ano</button>
+        </div>
+        <button type="submit" class="btn btn-primario">Aplicar</button>
+        <button type="button" id="btn-atualizar" class="btn btn-icone" title="Buscar de novo no banco (ignora o cache)" aria-label="Atualizar dados">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.7 6.3A8 8 0 1 0 20 12h-2a6 6 0 1 1-1.8-4.2L13 11h7V4l-2.3 2.3Z"/></svg>
+        </button>
+      </form>
+    </header>
+
+    <div class="faixa-plano">
+      <div class="seletor-plano" role="group" aria-label="Plano de contas">
+        <button type="button" class="plano-opcao" data-plano="CUSTO VARIAVEL"><i class="pv"></i>Custos variáveis</button>
+        <button type="button" class="plano-opcao" data-plano="CUSTO FIXO"><i class="pf"></i>Custos fixos</button>
+        <button type="button" class="plano-opcao" data-plano="ATIVO (COMPRAS)"><i class="pa"></i>Ativos <small>revenda e produção</small></button>
+        <button type="button" class="plano-opcao" data-plano="TODOS"><i class="pt"></i>Todos</button>
+      </div>
+      <label class="interruptor" title="Empréstimos, investimentos, distribuição de sócios... (CONTAS_FORA no .env)">
+        <input type="checkbox" id="incluir-fora">
+        <span class="trilho" aria-hidden="true"></span>
+        Incluir contas fora do gerencial
+      </label>
+    </div>
+
+    <div id="erro-geral" class="erro-geral" role="alert" hidden></div>
+    <div id="alertas"></div>
+    <div class="carregador" aria-hidden="true"><span></span></div>
+
+    <!-- Visão geral -->
+    <section id="aba-visao" class="aba">
+      <div class="kpis" id="kpis-visao"></div>
+      <div class="card">
+        <div class="card-topo"><h3>Distribuição por plano de contas</h3><p>Todo o período. Clique num plano para analisá-lo.</p></div>
+        <div id="composicao" class="composicao"></div>
+      </div>
+      <div class="grade grade-2-1">
+        <div class="card">
+          <div class="card-topo"><h3 id="titulo-mensal">Por mês</h3><p>Variação para o mês anterior acima de cada barra. Clique num mês para ver os pagamentos.</p></div>
+          <div id="grafico-mensal" class="grafico"></div>
+        </div>
+        <div class="card">
+          <div class="card-topo"><h3 id="titulo-aumentos">Maiores aumentos</h3><p>Por conta contábil</p></div>
+          <div id="aumentos-visao"></div>
+        </div>
+      </div>
+      <div class="grade grade-3">
+        <div class="card"><div class="card-topo"><h3>Contas contábeis</h3><p>As 8 maiores do período</p></div><div id="rk-contas"></div></div>
+        <div class="card"><div class="card-topo"><h3>Fornecedores</h3><p>Os 8 maiores do período</p></div><div id="rk-fornecedores"></div></div>
+        <div class="card"><div class="card-topo"><h3>Grupos</h3><p>Grupos da planilha de classificação</p></div><div id="rk-grupos"></div></div>
+      </div>
+    </section>
+
+    <!-- Pagamentos -->
+    <section id="aba-pagamentos" class="aba" hidden>
+      <div class="kpis" id="kpis-pagamentos"></div>
+      <div id="tb-pagamentos"></div>
+    </section>
+
+    <!-- Resumo -->
+    <section id="aba-resumo" class="aba" hidden>
+      <div id="tb-resumo-plano"></div>
+      <div id="tb-resumo-conta"></div>
+    </section>
+
+    <!-- Pagas e a pagar -->
+    <section id="aba-apagar" class="aba" hidden>
+      <div class="kpis" id="kpis-apagar"></div>
+      <div id="tb-ap-plano"></div>
+      <div id="tb-ap-conta"></div>
+      <div id="tb-abertos"></div>
+    </section>
+
+    <!-- Evolução mensal -->
+    <section id="aba-evolucao" class="aba" hidden>
+      <div class="barra-controles">
+        <div class="segmentado" role="group" aria-label="Ver por">
+          <span>Ver por</span>
+          <button type="button" data-evolucao-por="plano">Plano</button>
+          <button type="button" data-evolucao-por="conta">Conta contábil</button>
+          <button type="button" data-evolucao-por="grupo">Grupo</button>
+          <button type="button" data-evolucao-por="fornecedor">Fornecedor</button>
+        </div>
+        <label class="campo campo-linha">Comparar <select class="sel-comparar"></select></label>
+      </div>
+      <div class="card">
+        <div class="card-topo"><h3>Total por mês</h3><p>Variação para o mês anterior acima de cada barra (* mês em andamento, comparado com o mesmo período do mês anterior).</p></div>
+        <div id="grafico-evolucao" class="grafico"></div>
+      </div>
+      <div class="grade grade-2">
+        <div class="card"><div class="card-topo"><h3 id="titulo-evo-aumentos">Maiores aumentos</h3></div><div id="evo-aumentos"></div></div>
+        <div class="card"><div class="card-topo"><h3 id="titulo-evo-reducoes">Maiores reduções</h3></div><div id="evo-reducoes"></div></div>
+      </div>
+      <div id="tb-evolucao"></div>
+    </section>
+
+    <!-- Semanal -->
+    <section id="aba-semanal" class="aba" hidden>
+      <div class="barra-controles">
+        <div class="segmentado" role="group" aria-label="Ver por">
+          <span>Ver por</span>
+          <button type="button" data-semanal-por="plano">Plano</button>
+          <button type="button" data-semanal-por="conta">Conta contábil</button>
+          <button type="button" data-semanal-por="grupo">Grupo</button>
+          <button type="button" data-semanal-por="fornecedor">Fornecedor</button>
+        </div>
+      </div>
+      <div class="kpis" id="kpis-semanal"></div>
+      <div class="card">
+        <div class="card-topo"><h3>Pago por semana</h3><p>Segunda a domingo, pela data de pagamento. Barras mais claras: semana incompleta no período.</p></div>
+        <div id="grafico-semanal" class="grafico"></div>
+      </div>
+      <div id="tb-semanal"></div>
+    </section>
+
+    <!-- Fornecedores -->
+    <section id="aba-fornecedores" class="aba" hidden>
+      <div class="barra-controles">
+        <label class="campo campo-linha">Comparar <select class="sel-comparar"></select></label>
+      </div>
+      <div class="kpis" id="kpis-fornecedores"></div>
+      <div class="grade grade-2">
+        <div class="card"><div class="card-topo"><h3>Maiores fornecedores</h3><p>Os 12 maiores do período</p></div><div id="rk-fornecedores-aba"></div></div>
+        <div class="card"><div class="card-topo"><h3 id="titulo-forn-aumentos">Maiores aumentos</h3><p>Por fornecedor</p></div><div id="forn-aumentos"></div></div>
+      </div>
+      <div id="tb-fornecedores"></div>
+    </section>
+  </main>
+
+  <script src="/js/util.js"></script>
+  <script src="/js/tabela.js"></script>
+  <script src="/js/graficos.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
