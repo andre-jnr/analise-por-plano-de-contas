@@ -6,3 +6,4 @@ dados/backups/
 dados/*.tmp
 dados/usuarios.json
 dados/.segredo_sessao
+servidor/.node

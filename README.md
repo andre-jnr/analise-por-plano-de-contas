@@ -28,6 +28,18 @@ python app.py --novo-superusuario :: cria ou redefine um superusuário (pede usu
 
 Ou clique duas vezes em **Abrir Painel.bat**.
 
+## Publicar no servidor (Windows)
+
+1. Copie a pasta do projeto para o servidor. Leve junto o `dados/usuarios.json` (os usuários, como o superusuário **andre**) e o `dados/classificacao.json`: eles não vão pelo git.
+2. Tenha o Python 3.10+ instalado.
+3. Crie o `.env` a partir do `.env.example`, com o login dos bancos SISMOURA.
+4. Clique duas vezes em `servidor\instalar.bat` e confirme o pedido de administrador.
+
+Sobe sozinho ao ligar o computador (tarefa agendada "Pagamentos por plano de contas (3017)"), reinicia se cair,
+e fica acessível em http://NOME-DO-SERVIDOR:3017. Log: `logs\servidor.log`.
+Para atualizar: copie os arquivos novos e rode o `instalar.bat` de novo. Não sobrescreva a pasta `dados\` do servidor: ela tem a classificação e os usuários de lá.
+Para remover: `servidor\desinstalar.bat` (não apaga dados).
+
 ## Login e usuários
 
 O painel pede **usuário e senha**. Sem login, nenhuma tela e nenhuma rota de dados responde.
@@ -81,7 +93,7 @@ O apelido é o que vem depois de `LOJA_` (aqui, `PARQUE10`). Parque Dez, Ponta N
 | Só a Ponta Negra | `LOJAS=pontanegra` |
 | Todas | `LOJAS=moradadosol,parque10,pontanegra,monte,flores,cd` |
 
-**3. Reinicie o painel.** Feche a janela do `Abrir Painel.bat` e abra de novo. No servidor, reinicie a tarefa agendada ou o computador.
+**3. Reinicie o painel.** Feche a janela do `Abrir Painel.bat` e abra de novo. No servidor, rode o `servidor\instalar.bat` de novo (ele reinicia o painel) ou reinicie o computador.
 
 Com mais de uma unidade, aparece o seletor **Unidade** no topo da página. Uma unidade fora de `LOJAS` não aparece e o banco dela nunca é consultado.
 
@@ -206,6 +218,7 @@ web/                      página (HTML, CSS e JS). É a única pasta entregue a
 web/js/cadastro.js        aba Classificação das contas
 web/js/usuarios.js        aba Usuários e troca da própria senha
 web/login.html, js/login.js  tela de login
+servidor/                 scripts de publicação no servidor Windows (instalar.bat, desinstalar.bat)
 ```
 
 ## Segurança
