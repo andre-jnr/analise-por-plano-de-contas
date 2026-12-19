@@ -4,3 +4,5 @@ __pycache__/
 logs/
 dados/backups/
 dados/*.tmp
+dados/usuarios.json
+dados/.segredo_sessao

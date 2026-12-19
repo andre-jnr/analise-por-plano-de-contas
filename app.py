@@ -5,23 +5,25 @@ Dados ao vivo do SISMOURA (somente leitura) das unidades listadas em LOJAS no .e
   python app.py             -> modo local: só este computador (http://localhost:PORTA)
   python app.py --producao  -> servidor da empresa: Waitress, aceita acesso da rede
   python app.py --testar    -> testa a conexão com o banco de cada unidade (diagnóstico)
+  python app.py --novo-superusuario -> cria ou redefine um superusuário (pede usuário e senha)
+
+Todas as telas e rotas exigem login (usuários em dados/usuarios.json, ver backend/usuarios.py).
 """
-import hmac
 import json
 import logging
 import socket
 import sys
 import threading
 import time
-from datetime import date
-from urllib.parse import quote
+from datetime import date, timedelta
+from urllib.parse import quote, urlparse
 
-from flask import Flask, Response, request, send_from_directory
+from flask import Flask, Response, g, redirect, request, send_from_directory, session
 
-from backend import cadastro, consultas, exportar
+from backend import cadastro, consultas, exportar, usuarios
 from backend.banco import Conexao, ErroBanco
-from backend.config import (CACHE_MINUTOS, MESES_MAX, MESES_PADRAO, PORTA, RAIZ, SENHA_CADASTRO, UNIDADES,
-                            UNIDADES_POR_ID)
+from backend.config import (CACHE_MINUTOS, MESES_MAX, MESES_PADRAO, PORTA, RAIZ, SESSAO_HORAS, UNIDADES,
+                            UNIDADES_POR_ID, segredo_sessao)
 
 PORTA_OCUPADA = 3
 WEB = RAIZ / "web"
@@ -31,7 +33,14 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s  %(message)s", datef
 log = logging.getLogger("pagamentos")
 
 app = Flask(__name__, static_folder=None)
-app.config["MAX_CONTENT_LENGTH"] = 60 * 1024 * 1024  # exportação de tabelas grandes
+app.config.update(
+    MAX_CONTENT_LENGTH=60 * 1024 * 1024,  # exportação de tabelas grandes
+    SECRET_KEY=segredo_sessao(),
+    SESSION_COOKIE_NAME="pagamentos_sessao",
+    SESSION_COOKIE_HTTPONLY=True,
+    SESSION_COOKIE_SAMESITE="Lax",
+    PERMANENT_SESSION_LIFETIME=timedelta(hours=SESSAO_HORAS),
+)
 
 
 # ------------------------------------------------------------------
@@ -81,6 +90,115 @@ def _unidade():
 
 
 # ------------------------------------------------------------------
+# Login: tudo exige usuário, menos a tela de login e o que ela usa
+# ------------------------------------------------------------------
+PUBLICAS = {"/login", "/api/login", "/js/login.js", "/css/app.css", "/assets/favicon.svg"}
+SEM_TROCA_DE_SENHA = {"/api/eu", "/api/eu/senha", "/api/logout"}
+
+
+def _erro(texto, status, **extra):
+    return _json({"erro": texto, **extra}, status)
+
+
+@app.before_request
+def exigir_login():
+    # pedidos que alteram algo precisam vir do próprio painel (proteção contra outro site usar a sessão)
+    if request.method not in ("GET", "HEAD", "OPTIONS"):
+        origem = request.headers.get("Origin")
+        if origem and urlparse(origem).netloc != request.host:
+            return _erro("Origem não permitida.", 403)
+    g.usuario = usuarios.da_sessao(session.get("u"), session.get("s"))
+    if request.path in PUBLICAS:
+        return None
+    if not g.usuario:
+        session.clear()
+        if request.path.startswith("/api/"):
+            return _erro("Sua sessão terminou. Entre de novo.", 401, login=True)
+        volta = request.full_path if request.path not in ("/", "/index.html") else ""
+        return redirect(f"/login?volta={quote(volta.rstrip('?'))}" if volta else "/login")
+    if g.usuario.get("trocar_senha") and request.path.startswith("/api/") and request.path not in SEM_TROCA_DE_SENHA:
+        return _erro("Troque a sua senha para continuar.", 403, trocarSenha=True)
+    if request.path.startswith("/api/usuarios") and g.usuario["perfil"] != "admin":
+        return _erro("Só o superusuário pode cadastrar usuários.", 403)
+    return None
+
+
+def _pode_classificar():
+    return g.usuario and g.usuario["perfil"] in ("admin", "editor")
+
+
+@app.get("/login")
+def tela_login():
+    if g.usuario:
+        return redirect("/")
+    return send_from_directory(WEB, "login.html")
+
+
+@app.post("/api/login")
+def api_login():
+    d = request.get_json(silent=True) or {}
+    try:
+        u = usuarios.entrar(d.get("usuario"), d.get("senha"), request.remote_addr)
+    except usuarios.ErroUsuario as e:
+        return _erro(_frase(e), 401)
+    session.clear()
+    session.permanent = True
+    session.update(u=u["usuario"], s=u["sessao"])
+    return _json({"usuario": usuarios.publico(u)})
+
+
+@app.post("/api/logout")
+def api_logout():
+    session.clear()
+    return _json({"ok": True})
+
+
+@app.get("/api/eu")
+def api_eu():
+    return _json({"usuario": usuarios.publico(g.usuario), "perfis": usuarios.PERFIS, "senhaMinima": usuarios.SENHA_MIN})
+
+
+@app.post("/api/eu/senha")
+def api_eu_senha():
+    d = request.get_json(silent=True) or {}
+    try:
+        u = usuarios.trocar_minha_senha(g.usuario["usuario"], d.get("atual"), d.get("nova"), request.remote_addr)
+    except usuarios.ErroUsuario as e:
+        return _erro(_frase(e), 400)
+    session["s"] = u["sessao"]  # continua logado aqui; as outras sessões desse usuário caem
+    return _json({"usuario": usuarios.publico(u)})
+
+
+@app.get("/api/usuarios")
+def api_usuarios():
+    return _json({"usuarios": usuarios.lista(), "perfis": usuarios.PERFIS, "senhaMinima": usuarios.SENHA_MIN})
+
+
+@app.post("/api/usuarios")
+def api_usuarios_salvar():
+    d = request.get_json(silent=True) or {}
+    try:
+        return _json({"usuario": usuarios.salvar(d, g.usuario["usuario"], request.remote_addr)})
+    except usuarios.ErroUsuario as e:
+        return _erro(_frase(e), 400)
+
+
+@app.post("/api/usuarios/excluir")
+def api_usuarios_excluir():
+    d = request.get_json(silent=True) or {}
+    try:
+        usuarios.excluir(str(d.get("usuario") or ""), g.usuario["usuario"], request.remote_addr)
+    except usuarios.ErroUsuario as e:
+        return _erro(_frase(e), 400)
+    return _json({"ok": True})
+
+
+def _frase(e):
+    t = str(e)
+    return f"{t[:1].upper()}{t[1:]}."
+
+
+# ------------------------------------------------------------------
 # Rotas
 # ------------------------------------------------------------------
 @app.get("/")
@@ -103,7 +221,7 @@ def api_config():
         "periodoPadrao": {"inicio": soma_meses(atual, -(MESES_PADRAO - 1)).isoformat()[:7], "fim": atual.isoformat()[:7]},
         "mesesMax": MESES_MAX,
         "hoje": hoje.isoformat(),
-        "cadastroComSenha": bool(SENHA_CADASTRO),
+        "usuario": usuarios.publico(g.usuario),
     })
 
 
@@ -165,21 +283,14 @@ def api_exportar():
 XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
 
 
-def _senha_ok():
-    """Com SENHA_CADASTRO no .env, as alterações exigem a senha (cabeçalho X-Senha-Cadastro)."""
-    if not SENHA_CADASTRO:
-        return True
-    enviada = request.headers.get("X-Senha-Cadastro", "")
-    return hmac.compare_digest(enviada.encode("utf-8"), SENHA_CADASTRO.encode("utf-8"))
-
-
 def _alteracao(funcao):
-    if not _senha_ok():
-        return _json({"erro": "Senha do cadastro incorreta.", "senha": True}, 401)
+    """Alterações na classificação: só superusuário e quem tem o perfil "Classifica contas"."""
+    if not _pode_classificar():
+        return _erro("O seu usuário só pode consultar. Peça ao superusuário para alterar a classificação.", 403)
     try:
         return funcao()
     except cadastro.ErroCadastro as e:
-        return _json({"erro": f"{str(e)[:1].upper()}{str(e)[1:]}."}, 400)
+        return _erro(_frase(e), 400)
 
 
 @app.get("/api/contas")
@@ -225,7 +336,7 @@ def api_contas_salvar():
                 raise cadastro.ErroCadastro(f"não foi possível conferir a conta no SISMOURA ({e})") from None
         if do_banco:
             d["conta"] = do_banco["conta"]  # grava com o nome exato do SISMOURA
-        conta = cadastro.salvar(d, request.remote_addr, existe_no_banco=bool(do_banco))
+        conta = cadastro.salvar(d, _quem(), existe_no_banco=bool(do_banco))
         return _json({"conta": conta, "listas": cadastro.lista()["listas"]})
     return _alteracao(salvar)
 
@@ -233,13 +344,13 @@ def api_contas_salvar():
 @app.post("/api/contas/listas/remover")
 def api_contas_lista_remover():
     d = request.get_json(silent=True) or {}
-    return _alteracao(lambda: _json({"listas": cadastro.remover_da_lista(d.get("campo"), d.get("valor"), request.remote_addr)}))
+    return _alteracao(lambda: _json({"listas": cadastro.remover_da_lista(d.get("campo"), d.get("valor"), _quem())}))
 
 
 @app.post("/api/contas/excluir")
 def api_contas_excluir():
     d = request.get_json(silent=True) or {}
-    return _alteracao(lambda: (cadastro.excluir(d.get("conta"), request.remote_addr), _json({"ok": True}))[1])
+    return _alteracao(lambda: (cadastro.excluir(d.get("conta"), _quem()), _json({"ok": True}))[1])
 
 
 @app.get("/api/contas/exportar")
@@ -262,7 +373,12 @@ def api_contas_importar():
         return _json({"erro": "Arquivo grande demais (máximo de 10 MB)."}, 400)
     modo = request.form.get("modo", "mesclar")
     previa = request.form.get("confirmar") != "1"
-    return _alteracao(lambda: _json(cadastro.importar(conteudo, arq.filename, modo, previa, request.remote_addr)))
+    return _alteracao(lambda: _json(cadastro.importar(conteudo, arq.filename, modo, previa, _quem())))
+
+
+def _quem():
+    """Quem fez a alteração, para o log da classificação."""
+    return f"{g.usuario['usuario']} ({request.remote_addr})" if g.usuario else request.remote_addr
 
 
 def _com_conexao(unidade, funcao, *args):
@@ -305,6 +421,13 @@ def main():
     args = sys.argv[1:]
     if "--testar" in args:
         sys.exit(_testar())
+    if "--novo-superusuario" in args:
+        try:
+            usuarios.criar_superusuario_terminal()
+        except usuarios.ErroUsuario as e:
+            print(f"Erro: {_frase(e)}")
+            sys.exit(1)
+        sys.exit(0)
 
     if not UNIDADES:
         log.warning("Nenhuma unidade em LOJAS no .env: o painel vai abrir vazio. Veja o README.")
@@ -315,6 +438,10 @@ def main():
         cadastro.carregar()
     except cadastro.ErroCadastro as e:
         log.warning("Cadastro de contas: %s", e)
+    try:
+        usuarios.carregar()
+    except usuarios.ErroUsuario as e:
+        log.warning("Usuários: %s", e)
 
     if not _porta_livre(PORTA):
         log.error("A porta %s já está em uso. Feche o outro programa ou ajuste PORT no .env.", PORTA)

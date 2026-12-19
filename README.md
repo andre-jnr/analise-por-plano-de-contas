@@ -23,9 +23,40 @@ pip install -r requirements.txt
 python app.py            :: local, só neste computador -> http://localhost:3017
 python app.py --producao :: servidor, acessível pela rede
 python app.py --testar   :: testa a conexão com o banco de cada unidade
+python app.py --novo-superusuario :: cria ou redefine um superusuário (pede usuário e senha)
 ```
 
 Ou clique duas vezes em **Abrir Painel.bat**.
+
+## Login e usuários
+
+O painel pede **usuário e senha**. Sem login, nenhuma tela e nenhuma rota de dados responde.
+
+O superusuário cadastra as outras pessoas na aba **Usuários** (em *Configuração*, só ele vê):
+
+1. Clique em **Novo usuário** e digite o nome. O usuário (login) é sugerido a partir do nome, por exemplo *maria.silva*, e a senha inicial já vem gerada. Dá para trocar os dois.
+2. Escolha o perfil:
+   - **Superusuário**: vê tudo, classifica as contas e cadastra usuários.
+   - **Classifica contas**: vê tudo e altera a classificação das contas.
+   - **Só consulta**: vê os relatórios e exporta para Excel, sem alterar nada.
+3. Clique em **Criar usuário**. Aparece uma janela com o endereço, o usuário e a senha, e o botão **Copiar** para mandar para a pessoa.
+4. Com a opção **Pedir para a pessoa criar a própria senha** ligada (o padrão), no primeiro acesso o painel obriga a pessoa a trocar a senha recebida por uma só dela.
+
+Clicar num usuário permite mudar o nome e o perfil, definir uma nova senha (por exemplo, quando a pessoa esquecer), desativar ou excluir. Ao desativar ou trocar a senha, a sessão aberta da pessoa cai na hora. Ninguém pode desativar, rebaixar ou excluir a si mesmo, e sempre fica pelo menos um superusuário ativo.
+
+Cada pessoa troca a própria senha pelo **ícone de chave** no rodapé do menu. O ícone ao lado é o **Sair**.
+
+**Como os usuários são guardados**
+- Ficam em `dados/usuarios.json`, que não vai para o git e não é servido pelo navegador. As senhas são guardadas só como hash (scrypt, com sal); ninguém consegue ler a senha no arquivo.
+- O login vale por `SESSAO_HORAS` (12 horas por padrão). O cookie é assinado com a chave `SEGREDO_SESSAO` do `.env` ou, se ela estiver vazia, com a chave criada sozinha em `dados/.segredo_sessao`. Apagar essa chave derruba todos os logins.
+- Depois de 5 senhas erradas seguidas, o mesmo usuário fica bloqueado por 5 minutos naquele computador.
+- Logins, senhas recusadas e alterações de usuários ficam em `logs/acessos.log`. As alterações na classificação registram quem fez, em `logs/cadastro.log`.
+
+**Primeiro superusuário e recuperação de acesso.** O superusuário **andre** já foi criado. Em outra instalação, sem o `dados/usuarios.json`, há dois caminhos:
+- Preencha `SUPERUSUARIO` e `SUPERUSUARIO_SENHA` no `.env` e suba o painel uma vez. O usuário é criado, e depois a senha deve ser apagada do `.env`. Ela só é lida quando o arquivo de usuários ainda não existe.
+- Ou rode `python app.py --novo-superusuario`, que pede usuário e senha no terminal. Serve também para quem perdeu a senha do superusuário: o comando redefine a senha.
+
+Ao copiar o painel para o servidor, leve o `dados/usuarios.json` junto para manter os mesmos usuários.
 
 ## Colocar outras unidades (pelo `.env`)
 
@@ -88,7 +119,8 @@ No topo, escolha o período (mês inicial e final, ou os atalhos 3, 6 e 12 meses
 | **Evolução mensal** | Valor de cada mês e a variação para o mês anterior, por plano, conta, grupo ou fornecedor. Mostra os maiores aumentos e reduções entre dois meses à escolha. |
 | **Semanal** | Pago por semana (segunda a domingo), por plano, conta, grupo ou fornecedor. |
 | **Fornecedores** | Total por fornecedor, número de pagamentos, percentual, média, conta principal, último pagamento e a variação entre dois meses. |
-| **Classificação das contas** (Configuração) | Classifica as contas contábeis do SISMOURA: plano de contas, classificação, grupo e fora do gerencial. Também importa e exporta a classificação. Veja abaixo. |
+| **Classificação das contas** (Configuração) | Classifica as contas contábeis do SISMOURA: plano de contas, classificação, grupo e fora do gerencial. Também importa e exporta a classificação. Veja abaixo. Quem tem o perfil *Só consulta* vê a classificação, mas não altera. |
+| **Usuários** (Configuração) | Só para o superusuário: cadastro de quem pode entrar no painel. Veja *Login e usuários*. |
 
 Clicar numa conta, num fornecedor, num grupo ou num mês abre a aba **Pagamentos** já filtrada.
 
@@ -114,8 +146,8 @@ A classificação vale para todas as unidades, porque as contas têm o mesmo nom
 
 **Segurança dos dados do cadastro**
 - Antes de cada importação, e na primeira alteração de cada dia, o cadastro é copiado para `dados/backups/classificacao_AAAA-MM-DD_HHMMSS.json`. Para voltar atrás, importe um backup com **Substituir tudo**, ou copie o arquivo de volta para `dados/classificacao.json`.
-- Cada alteração fica registrada em `logs/cadastro.log`, com data, IP e o que mudou.
-- Para exigir senha nas alterações, preencha `SENHA_CADASTRO` no `.env`. A tela pede a senha uma vez por sessão do navegador. Sem senha, qualquer pessoa na rede pode alterar.
+- Cada alteração fica registrada em `logs/cadastro.log`, com data, usuário, IP e o que mudou.
+- Só o superusuário e o perfil *Classifica contas* podem alterar ou importar. O perfil *Só consulta* vê e exporta.
 - O arquivo é gravado de uma vez (temporário + troca), então nunca fica pela metade. Se alguém editar o JSON na mão, o painel relê sozinho.
 
 **De onde veio o cadastro:** na primeira vez que o painel subiu, o JSON foi criado a partir da planilha `dados/classificação_pagamentos.xlsx` (454 contas). As contas de `CONTAS_FORA` do `.env` foram marcadas como fora do gerencial (13 contas). A planilha não é mais usada e pode ser apagada.
@@ -146,7 +178,10 @@ A classificação vale para todas as unidades, porque as contas têm o mesmo nom
 | `PORT` | Porta do sistema | 3017 |
 | `LOJAS` | Unidades exibidas (veja acima) | `moradadosol` |
 | `ARQUIVO_CONTAS` | Arquivo do cadastro de contas | `dados/classificacao.json` |
-| `SENHA_CADASTRO` | Senha para alterar o cadastro pela tela (opcional) | vazia (sem senha) |
+| `SUPERUSUARIO` / `SUPERUSUARIO_SENHA` | Só quando `dados/usuarios.json` não existe: cria o primeiro superusuário. Apague a senha depois | vazios |
+| `SESSAO_HORAS` | Por quanto tempo o login vale | 12 |
+| `SEGREDO_SESSAO` | Chave que assina o cookie de login | criada em `dados/.segredo_sessao` |
+| `ARQUIVO_USUARIOS` | Arquivo dos usuários | `dados/usuarios.json` |
 | `CONTAS_FORA` | Só ao criar o cadastro pela primeira vez: contas fora do gerencial, separadas por `;` | lista do Relatório gerencial |
 | `MESES_PADRAO` | Meses que a tela abre (contando o atual) | 3 |
 | `MESES_MAX` | Maior período que dá para pedir de uma vez | 24 |
@@ -161,15 +196,21 @@ backend/config.py         leitura do .env (unidades, porta, ajustes)
 backend/banco.py          conexão somente leitura (READ UNCOMMITTED + rollback)
 backend/consultas.py      SQL das contas pagas e em aberto
 backend/cadastro.py       cadastro das contas: leitura, gravação, importação e exportação
+backend/usuarios.py       usuários, perfis, login e senhas (hash)
 backend/exportar.py       geração do .xlsx das tabelas
 dados/classificacao.json  cadastro das contas contábeis (backups em dados/backups/)
+dados/usuarios.json       usuários do painel (fora do git; só hash das senhas)
 logs/cadastro.log         registro das alterações do cadastro
+logs/acessos.log          logins, senhas recusadas e alterações de usuários
 web/                      página (HTML, CSS e JS). É a única pasta entregue ao navegador
 web/js/cadastro.js        aba Classificação das contas
+web/js/usuarios.js        aba Usuários e troca da própria senha
+web/login.html, js/login.js  tela de login
 ```
 
 ## Segurança
 
-- Só a pasta `web/` é servida. O `.env`, o cadastro e o código respondem 404 (o cadastro sai só pelas rotas de exportação).
+- Todas as telas e rotas exigem login, menos a própria tela de login. Pedidos que alteram dados só são aceitos quando vêm do próprio painel (cookie SameSite e conferência da origem).
+- Só a pasta `web/` é servida. O `.env`, o cadastro, os usuários e o código respondem 404 (o cadastro sai só pelas rotas de exportação).
 - As mensagens de erro mostram só o motivo resumido, sem servidor, banco ou usuário.
-- O painel não tem login. Mantenha-o só na rede interna (regra 5 das orientações). Para proteger o cadastro, use `SENHA_CADASTRO`.
+- O painel usa http, sem criptografia. Mantenha-o só na rede interna (regra 5 das orientações).

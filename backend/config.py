@@ -50,8 +50,22 @@ MESES_PADRAO = max(1, _int("MESES_PADRAO", "3"))
 ARQUIVO_CONTAS = RAIZ / (os.getenv("ARQUIVO_CONTAS") or "dados/classificacao.json")
 # Planilha antiga: só é lida uma vez, para criar o cadastro quando o JSON ainda não existe
 PLANILHA_ANTIGA = RAIZ / "dados" / "classificação_pagamentos.xlsx"
-# Senha para alterar o cadastro pela tela (opcional). Vazia: qualquer um na rede pode alterar.
-SENHA_CADASTRO = os.getenv("SENHA_CADASTRO", "")
+# Usuários do painel (login). As senhas ficam só em hash. O arquivo não vai para o git.
+ARQUIVO_USUARIOS = RAIZ / (os.getenv("ARQUIVO_USUARIOS") or "dados/usuarios.json")
+# Por quanto tempo o login vale sem precisar entrar de novo (horas)
+SESSAO_HORAS = max(1, _int("SESSAO_HORAS", "12"))
+
+
+def segredo_sessao():
+    """Chave que assina o cookie de login. Vem de SEGREDO_SESSAO no .env ou é criada em dados/.segredo_sessao."""
+    if os.getenv("SEGREDO_SESSAO"):
+        return os.getenv("SEGREDO_SESSAO")
+    arq = RAIZ / "dados" / ".segredo_sessao"
+    if not arq.exists():
+        import secrets
+        arq.parent.mkdir(parents=True, exist_ok=True)
+        arq.write_text(secrets.token_hex(32), encoding="utf-8")
+    return arq.read_text(encoding="utf-8").strip()
 
 
 def normaliza(s):
@@ -64,7 +78,7 @@ def normaliza(s):
 
 
 # Contas fora do gerencial usadas só ao criar o cadastro pela primeira vez (separadas por ";").
-# Depois disso, a marcação "Fora do gerencial" é feita na aba Contas contábeis.
+# Depois disso, a marcação "Fora do gerencial" é feita na aba Classificação das contas.
 CONTAS_FORA_INICIAL = [c.strip() for c in os.getenv("CONTAS_FORA", "").split(";") if c.strip()]
 
 

@@ -4,10 +4,9 @@
    escolhe-se um que já existe ou cria-se um novo na hora, e ele passa a aparecer nas próximas vezes.
    Usa o objeto Painel (app.js) para ler os pagamentos carregados e avisar as outras abas. */
 (function () {
-  const { esc, fmtMoeda, fmtNumero, fmtCompacto, fmtData, api, aviso, simplifica } = window.U;
+  const { esc, fmtMoeda, fmtNumero, fmtCompacto, fmtData, api, postJSON, janela, aviso, simplifica } = window.U;
   let P;       // Painel (app.js)
   let tabela;  // Tabela das contas
-  const CHAVE_SENHA = "senhaCadastro";
   const ROTULOS = { "CUSTO VARIAVEL": "Custo variável", "CUSTO FIXO": "Custo fixo", "ATIVO (COMPRAS)": "Ativo (revenda e produção)" };
   const EXTRAS = [
     { chave: "orcamento", titulo: "Orçamento" },
@@ -24,31 +23,9 @@
   const banco = {};
   let filtroInicial = false; // esconde as contas que não existem na unidade na primeira vez
 
-  // ---------------------------------------------------------------- chamadas que alteram o cadastro
-  async function alterar(url, opcoes = {}) {
-    for (let tentativa = 0; tentativa < 3; tentativa++) {
-      const headers = { ...(opcoes.headers || {}) };
-      const senha = sessionStorage.getItem(CHAVE_SENHA);
-      if (senha) headers["X-Senha-Cadastro"] = senha;
-      const r = await fetch(url, { ...opcoes, headers });
-      let corpo = null;
-      try { corpo = await r.json(); } catch { /* */ }
-      if (r.status === 401 && corpo && corpo.senha) {
-        sessionStorage.removeItem(CHAVE_SENHA);
-        const nova = await pedirSenha(tentativa > 0);
-        if (!nova) throw new Error("Alteração cancelada.");
-        sessionStorage.setItem(CHAVE_SENHA, nova);
-        continue;
-      }
-      if (!r.ok) throw new Error((corpo && corpo.erro) || `Erro ${r.status}.`);
-      return corpo;
-    }
-    throw new Error("Senha do cadastro incorreta.");
-  }
-
-  const postJSON = (url, dados) => alterar(url, {
-    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(dados),
-  });
+  /** Pode alterar a classificação? (superusuário e perfil "Classifica contas") */
+  const podeEditar = () => ["admin", "editor"].includes(P.S.usuario?.perfil);
+  const alterar = (url, opcoes) => api(url, opcoes);
 
   /** Grava a classificação de uma conta e atualiza o estado em memória. Devolve a conta como ficou. */
   async function salvarConta(dados) {
@@ -138,6 +115,7 @@
   }
 
   function selectPlano(l) {
+    if (!podeEditar()) return l.plano ? `<span class="plano-texto"><i style="background:${P.cor(l.plano)}"></i>${esc(ROTULOS[l.plano])}</span>` : `<span class="col-suave">(sem plano)</span>`;
     const k = P.chaveConta(l.conta);
     return `<span class="sel-plano" style="--cor:${l.plano ? P.cor(l.plano) : "transparent"}">
       <select data-campo="plano" data-k="${esc(k)}" aria-label="Plano de contas de ${esc(l.conta)}">
@@ -147,6 +125,7 @@
   }
 
   function selectClassificacao(l) {
+    if (!podeEditar()) return esc(l.classificacao || "");
     const k = P.chaveConta(l.conta);
     const lista = opcoes("classificacao").map((o) => o.valor);
     if (l.classificacao && !lista.includes(l.classificacao)) lista.push(l.classificacao);
@@ -169,8 +148,8 @@
     { chave: "classificacao", titulo: "Classificação", tipo: "texto", fmt: (v, l) => selectClassificacao(l) },
     { chave: "grupo", titulo: "Grupo", tipo: "texto", largura: 210 },
     { chave: "fora", titulo: "Fora do gerencial", tipo: "texto", valor: (l) => (l.fora ? "Sim" : "Não"),
-      fmt: (v, l) => `<label class="chk-inline"><input type="checkbox" data-campo="fora" data-k="${esc(P.chaveConta(l.conta))}" ${l.fora ? "checked" : ""}
-        aria-label="${esc(l.conta)} fora do gerencial"> ${l.fora ? "Sim" : "Não"}</label>` },
+      fmt: (v, l) => (!podeEditar() ? (l.fora ? "Sim" : "Não") : `<label class="chk-inline"><input type="checkbox" data-campo="fora" data-k="${esc(P.chaveConta(l.conta))}" ${l.fora ? "checked" : ""}
+        aria-label="${esc(l.conta)} fora do gerencial"> ${l.fora ? "Sim" : "Não"}</label>`) },
     { chave: "situacao", titulo: "Situação", tipo: "texto", fmt: fmtSituacao },
     { chave: "pago", titulo: "Pago no período", tipo: "moeda", soma: true },
     { chave: "n", titulo: "Pagamentos", tipo: "numero", soma: true },
@@ -191,7 +170,7 @@
       arquivo: () => `Classificacao das contas - ${unidadeNome()}`,
       subtituloExport: () => `Contas do SISMOURA: ${unidadeNome()} · pago em ${P.periodoTexto()}`,
       porPagina: 50, ordem: { chave: "pago", dir: "desc" },
-      aoClicar: (l) => editar(l), dica: "Classificar a conta",
+      aoClicar: (l) => { if (podeEditar()) editar(l); }, dica: "Classificar a conta",
       colunas: colunas(),
     });
 
@@ -266,6 +245,8 @@
 
   function render() {
     if (!tabela) return;
+    document.querySelector("#btn-importar-contas").hidden = !podeEditar();
+    document.querySelector("#aviso-so-consulta").hidden = podeEditar();
     const b = bancoAtual();
     if (!b || (!b.contas && !b.erro)) carregarBanco();
     tabela.definir(linhas(), colunas(), { manterPagina: true });
@@ -495,45 +476,6 @@
     });
     const alvo = focar ? d.querySelector(`[name=${focar}]`) : d.querySelector("[name=plano]:checked") || d.querySelector("[name=plano]");
     alvo?.focus();
-  }
-
-  // ---------------------------------------------------------------- janelas (dialog)
-  function janela({ titulo, corpo, largura = 560 }) {
-    const d = document.createElement("dialog");
-    d.className = "janela";
-    d.style.width = `min(${largura}px, calc(100vw - 32px))`;
-    d.innerHTML = `
-      <form method="dialog" class="janela-form">
-        <header class="janela-topo">
-          <h2>${titulo}</h2>
-          <button type="button" class="janela-fechar" aria-label="Fechar">×</button>
-        </header>
-        <div class="janela-corpo">${corpo}</div>
-        <footer class="janela-rodape"></footer>
-      </form>`;
-    document.body.appendChild(d);
-    d.querySelector(".janela-fechar").addEventListener("click", () => d.close());
-    d.addEventListener("close", () => d.remove());
-    d.addEventListener("click", (e) => { if (e.target === d) d.close(); }); // clique fora
-    d.showModal();
-    return d;
-  }
-
-  function pedirSenha(errou) {
-    return new Promise((resolve) => {
-      const d = janela({
-        titulo: "Senha da classificação", largura: 400,
-        corpo: `<p class="janela-texto">${errou ? '<b class="status-critico">Senha incorreta.</b> ' : ""}Para alterar a classificação das contas, digite a senha (SENHA_CADASTRO no .env).</p>
-          <label class="campo-form">Senha <input type="password" name="senha" autocomplete="current-password" required></label>`,
-      });
-      let valor = null;
-      d.querySelector(".janela-rodape").innerHTML = `<button type="button" class="btn btn-fantasma" value="cancelar">Cancelar</button>
-        <button type="submit" class="btn btn-primario">Continuar</button>`;
-      d.querySelector("[value=cancelar]").addEventListener("click", () => d.close());
-      d.querySelector("form").addEventListener("submit", () => { valor = d.querySelector("[name=senha]").value; });
-      d.addEventListener("close", () => resolve(valor));
-      d.querySelector("[name=senha]").focus();
-    });
   }
 
   // ---------------------------------------------------------------- importar

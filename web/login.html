@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar · Análise de custos</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+  <script>document.documentElement.dataset.tema = localStorage.getItem("tema") === "escuro" ? "escuro" : "claro";</script>
+</head>
+<body class="pagina-login">
+  <main class="login-caixa">
+    <div class="login-marca">
+      <span class="marca-icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 19V9h3v10H4Zm6.5 0V5h3v14h-3ZM17 19v-7h3v7h-3Z"/></svg>
+      </span>
+      <div>
+        <strong>Análise de custos</strong>
+        <small>Pagamentos por plano de contas</small>
+      </div>
+    </div>
+
+    <form id="form-login" class="login-form" novalidate>
+      <h1>Entrar</h1>
+      <p class="login-sub">Use o usuário e a senha que o administrador do painel passou para você.</p>
+
+      <label class="campo-form">Usuário
+        <input name="usuario" id="usuario" autocomplete="username" autocapitalize="none" spellcheck="false" required autofocus>
+      </label>
+      <label class="campo-form">Senha
+        <span class="senha-caixa">
+          <input name="senha" id="senha" type="password" autocomplete="current-password" required>
+          <button type="button" class="senha-ver" aria-label="Mostrar a senha" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c5 0 9 4.5 10 7-1 2.5-5 7-10 7S3 14.5 2 12c1-2.5 5-7 10-7Zm0 2c-3.5 0-6.6 2.9-7.8 5 1.2 2.1 4.3 5 7.8 5s6.6-2.9 7.8-5C18.6 9.9 15.5 7 12 7Zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z"/></svg>
+          </button>
+        </span>
+      </label>
+
+      <p id="login-erro" class="login-erro" role="alert" hidden></p>
+
+      <button type="submit" class="btn btn-primario login-botao">Entrar</button>
+    </form>
+
+    <p class="login-rodape">Esqueceu a senha? Fale com o superusuário do painel.</p>
+  </main>
+  <script src="/js/login.js"></script>
+</body>
+</html>

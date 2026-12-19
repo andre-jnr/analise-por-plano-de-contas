@@ -13,10 +13,10 @@
   ];
   const PLANO = Object.fromEntries(PLANOS.map((p) => [p.chave, p]));
   const TODOS = "TODOS";
-  const ABAS = ["visao", "pagamentos", "resumo", "apagar", "evolucao", "semanal", "fornecedores", "contas"];
+  const ABAS = ["visao", "pagamentos", "resumo", "apagar", "evolucao", "semanal", "fornecedores", "contas", "usuarios"];
 
   const S = {
-    config: null, unidade: null, inicio: null, fim: null,
+    config: null, usuario: null, unidade: null, inicio: null, fim: null,
     dados: null, pagos: [], abertos: [], meses: [], hoje: null, mesAtual: null,
     plano: localStorage.getItem("plano") || "CUSTO VARIAVEL",
     incluirFora: localStorage.getItem("incluirFora") === "1",
@@ -94,7 +94,11 @@
   async function iniciar() {
     aplicarTema(localStorage.getItem("tema") || "claro");
     aplicarMenu(localStorage.getItem("menuRecolhido") === "1");
+    window.Usuarios.iniciar(Painel); // antes de tudo: a troca de senha do 1º acesso usa este módulo
     try {
+      S.usuario = (await api("/api/eu")).usuario;
+      mostrarUsuario();
+      if (S.usuario.trocarSenha) await window.Usuarios.trocarMinhaSenha({ obrigatoria: true });
       const [config, contas] = await Promise.all([api("/api/config"), api("/api/contas")]);
       S.config = config;
       definirCadastro(contas.contas, contas.listas);
@@ -186,7 +190,19 @@
   }
 
   // ------------------------------------------------------------------ eventos
+  /** Nome, perfil e iniciais do usuário no rodapé do menu; aba Usuários só para o superusuário. */
+  function mostrarUsuario() {
+    const u = S.usuario;
+    $("#usuario-nome").textContent = u.nome;
+    $("#usuario-perfil").textContent = u.perfilNome;
+    $("#usuario-avatar").textContent = window.Usuarios.iniciais(u.nome);
+    $("#usuario-avatar").className = `avatar avatar-${u.perfil}`;
+    document.querySelector('.nav-item[data-aba="usuarios"]').hidden = u.perfil !== "admin";
+  }
+
   function ligarEventos() {
+    $("#btn-sair").addEventListener("click", () => window.Usuarios.sair());
+    $("#btn-minha-senha").addEventListener("click", () => window.Usuarios.trocarMinhaSenha());
     document.querySelectorAll(".nav-item").forEach((a) => a.addEventListener("click", (e) => {
       e.preventDefault();
       trocarAba(a.dataset.aba);
@@ -252,16 +268,18 @@
   }
 
   function trocarAba(aba, mexerHash = true) {
-    if (!ABAS.includes(aba)) aba = "visao";
+    if (!ABAS.includes(aba) || (aba === "usuarios" && S.usuario?.perfil !== "admin")) aba = "visao";
     S.aba = aba;
+    document.body.dataset.aba = aba;
     document.querySelectorAll(".aba").forEach((s) => { s.hidden = s.id !== `aba-${aba}`; });
     document.querySelectorAll(".nav-item").forEach((a) => a.classList.toggle("ativo", a.dataset.aba === aba));
     document.querySelectorAll(".nav-item").forEach((a) => (a.dataset.aba === aba ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
-    if (mexerHash && location.hash !== `#${aba}`) history.replaceState(null, "", `#${aba}`);
+    if (location.hash !== `#${aba}` && (mexerHash || location.hash)) history.replaceState(null, "", `#${aba}`);
     document.body.classList.remove("menu-aberto");
     $("#titulo-aba").textContent = document.querySelector(`.nav-item[data-aba="${aba}"] span`).textContent;
     window.Graficos.esconderDica();
-    if (S.dados) renderAba(aba);
+    if (aba === "usuarios") window.Usuarios.render(); // não depende dos dados do banco
+    else if (S.dados) renderAba(aba);
     else if (aba === "contas" && S.config) window.Cadastro.render(); // o cadastro abre mesmo sem o banco
   }
 
@@ -293,7 +311,7 @@
     sujo.delete(aba);
     ({ visao: renderVisao, pagamentos: renderPagamentos, resumo: renderResumo, apagar: renderAPagar,
       evolucao: renderEvolucao, semanal: renderSemanal, fornecedores: renderFornecedores,
-      contas: () => window.Cadastro.render() })[aba]();
+      contas: () => window.Cadastro.render(), usuarios: () => window.Usuarios.render() })[aba]();
   }
 
   function renderAlertas() {

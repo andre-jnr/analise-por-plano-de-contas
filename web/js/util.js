@@ -81,8 +81,55 @@
     const r = await fetch(url, opcoes);
     let corpo = null;
     try { corpo = await r.json(); } catch { /* resposta não-JSON */ }
-    if (!r.ok) throw new Error((corpo && corpo.erro) || `Erro ${r.status} ao falar com o servidor.`);
+    if (r.status === 401 && corpo && corpo.login) irParaLogin();
+    if (!r.ok) {
+      const e = new Error((corpo && corpo.erro) || `Erro ${r.status} ao falar com o servidor.`);
+      e.status = r.status;
+      e.trocarSenha = !!(corpo && corpo.trocarSenha);
+      throw e;
+    }
     return corpo;
+  }
+
+  const postJSON = (url, dados) => api(url, {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(dados),
+  });
+
+  /** A sessão acabou: vai para o login e depois volta para esta mesma aba. */
+  function irParaLogin() {
+    const volta = location.pathname + location.search + location.hash;
+    location.href = `/login?volta=${encodeURIComponent(volta)}`;
+  }
+
+  /** Janela (dialog) com título, corpo e rodapé vazio. Some do DOM ao fechar. */
+  function janela({ titulo, corpo, largura = 560, fixa = false }) {
+    const d = document.createElement("dialog");
+    d.className = "janela";
+    d.style.width = `min(${largura}px, calc(100vw - 32px))`;
+    d.innerHTML = `
+      <form method="dialog" class="janela-form">
+        <header class="janela-topo">
+          <h2>${titulo}</h2>
+          ${fixa ? "" : '<button type="button" class="janela-fechar" aria-label="Fechar">×</button>'}
+        </header>
+        <div class="janela-corpo">${corpo}</div>
+        <footer class="janela-rodape"></footer>
+      </form>`;
+    document.body.appendChild(d);
+    d.querySelector(".janela-fechar")?.addEventListener("click", () => d.close());
+    d.addEventListener("close", () => d.remove());
+    if (fixa) d.addEventListener("cancel", (e) => e.preventDefault()); // Esc não fecha
+    else d.addEventListener("click", (e) => { if (e.target === d) d.close(); }); // clique fora
+    d.showModal();
+    return d;
+  }
+
+  /** Senha fácil de ditar: sem letras que se confundem (l, 1, O, 0). */
+  function gerarSenha(n = 10) {
+    const letras = "abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789";
+    const v = new Uint32Array(n);
+    crypto.getRandomValues(v);
+    return [...v].map((x) => letras[x % letras.length]).join("");
   }
 
   /** Exporta para .xlsx (gerado no servidor). colunas: [{titulo, tipo, soma}], linhas: valores crus. */
@@ -128,6 +175,7 @@
 
   window.U = {
     esc, fmtMoeda, fmtNumero, fmtCompacto, fmtPct, fmtVar, variacao, fmtData, dataISO, parseISO,
-    rotuloMes, somaMeses, inicioSemana, numeroSemana, api, exportarExcel, aviso, simplifica, MESES,
+    rotuloMes, somaMeses, inicioSemana, numeroSemana, api, postJSON, irParaLogin, janela, gerarSenha,
+    exportarExcel, aviso, simplifica, MESES,
   };
 })();
