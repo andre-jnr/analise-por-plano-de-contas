@@ -1,13 +1,20 @@
-"""Cadastro das contas contábeis (dados/classificacao.json): plano de contas, classificação, grupo...
+"""Classificação das contas contábeis do SISMOURA (dados/classificacao.json).
 
-É o que diz se uma conta é custo variável, custo fixo ou ativo. Editado pela aba "Contas contábeis"
-do painel, que também importa e exporta o cadastro (JSON ou Excel).
+As contas contábeis existem no SISMOURA (tabela Conta_Contabil). Aqui só se guarda como cada uma entra
+no painel: plano de contas (custo variável, custo fixo ou ativo), classificação, grupo, orçamento,
+colunas de relatório e se fica fora do gerencial. Editado pela aba "Classificação das contas", que
+também importa e exporta (JSON ou Excel). Não se cria conta contábil por aqui.
 
 Formato do arquivo:
-  {"versao": 1, "atualizado_em": "...", "contas": [
+  {"versao": 1, "atualizado_em": "...",
+   "listas": {"classificacao": [...], "grupo": [...], "orcamento": [...], ...},
+   "contas": [
      {"conta": "AGUA E ESGOTO", "plano": "CUSTO FIXO", "classificacao": "DESPESAS OPERACIONAIS",
       "grupo": "DESPESAS ADM & USO E CONSUMO", "orcamento": "...", "relatorio_cd": "...",
       "relatorio_geral": "...", "fora": false}, ...]}
+
+"listas" guarda os valores já usados em cada campo de texto: a tela mostra essas opções, e um valor
+novo entra na lista quando é salvo pela primeira vez.
 
 O Excel exportado tem as mesmas colunas da antiga planilha classificação_pagamentos.xlsx
 (PAGAMENTOS, GRUPO, PLANO DE CONTAS, CLASSIFICAÇÃO, ORÇAMENTO, PARA RELATÓRIO DO CD,
@@ -33,7 +40,7 @@ from .config import ARQUIVO_CONTAS, CONTAS_FORA_INICIAL, PLANILHA_ANTIGA, RAIZ, 
 
 log = logging.getLogger("pagamentos")
 _trava = threading.RLock()
-_estado = {"contas": {}, "lido_em": None, "atualizado_em": None}
+_estado = {"contas": {}, "listas": {}, "lido_em": None, "atualizado_em": None}
 
 PLANOS = ["CUSTO VARIAVEL", "CUSTO FIXO", "ATIVO (COMPRAS)"]
 # campo -> (título no Excel, outros nomes aceitos na importação)
@@ -48,6 +55,8 @@ CAMPOS = {
     "fora": ("FORA DO GERENCIAL", ["FORA"]),
 }
 TEXTOS = ["grupo", "plano", "classificacao", "orcamento", "relatorio_cd", "relatorio_geral"]
+# campos com lista de valores (o plano não: ele só pode ser um dos três de PLANOS)
+CAMPOS_LISTA = ["classificacao", "grupo", "orcamento", "relatorio_cd", "relatorio_geral"]
 LOG_ALTERACOES = RAIZ / "logs" / "cadastro.log"
 
 
@@ -99,17 +108,50 @@ def _limpar(d, base=None):
     return c
 
 
+# ------------------------------------------------------------------ listas de valores
+def _juntar_listas(*fontes, contas=()):
+    """Junta listas ({campo: [valores]}) e os valores usados nas contas. Valores iguais sem contar
+    maiúsculas, acentos e espaços viram um só (vale a primeira grafia)."""
+    res = {}
+    for campo in CAMPOS_LISTA:
+        vistos = {}
+        for f in fontes:
+            for v in (f or {}).get(campo, []):
+                v = _texto(v)
+                if v and normaliza(v) not in vistos:
+                    vistos[normaliza(v)] = v
+        for c in contas:
+            v = c.get(campo)
+            if v and normaliza(v) not in vistos:
+                vistos[normaliza(v)] = v
+        res[campo] = sorted(vistos.values(), key=normaliza)
+    return res
+
+
+def _padronizar(c, listas):
+    """Usa a grafia que já está na lista (ex.: "Despesas rh" vira "DESPESAS RH")."""
+    for campo in CAMPOS_LISTA:
+        v = c.get(campo)
+        if v:
+            igual = next((x for x in listas.get(campo, []) if normaliza(x) == normaliza(v)), None)
+            if igual:
+                c[campo] = igual
+    return c
+
+
 # ------------------------------------------------------------------ arquivo
-def _gravar(contas):
+def _gravar(contas, listas=None):
     """Grava o JSON de uma vez (arquivo temporário + troca), para nunca ficar pela metade."""
     agora = datetime.now().isoformat(timespec="seconds")
     lista = sorted(contas.values(), key=lambda c: normaliza(c["conta"]))
-    corpo = json.dumps({"versao": 1, "atualizado_em": agora, "contas": lista}, ensure_ascii=False, indent=1)
+    listas = _juntar_listas(listas if listas is not None else _estado["listas"], contas=lista)
+    corpo = json.dumps({"versao": 1, "atualizado_em": agora, "listas": listas, "contas": lista},
+                       ensure_ascii=False, indent=1)
     ARQUIVO_CONTAS.parent.mkdir(parents=True, exist_ok=True)
     temp = ARQUIVO_CONTAS.with_suffix(".tmp")
     temp.write_text(corpo, encoding="utf-8")
     os.replace(temp, ARQUIVO_CONTAS)
-    _estado.update(contas=contas, lido_em=ARQUIVO_CONTAS.stat().st_mtime, atualizado_em=agora)
+    _estado.update(contas=contas, listas=listas, lido_em=ARQUIVO_CONTAS.stat().st_mtime, atualizado_em=agora)
 
 
 def _backup(motivo):
@@ -145,7 +187,7 @@ def _migrar():
     for nome in CONTAS_FORA_INICIAL:
         k = normaliza(nome)
         contas[k] = {**(contas.get(k) or _limpar({"conta": nome})), "fora": True}
-    _gravar(contas)
+    _gravar(contas, {})
 
 
 def carregar():
@@ -169,30 +211,30 @@ def carregar():
                 log.warning("Conta ignorada no cadastro: %s", e)
                 continue
             contas[normaliza(c["conta"])] = c
-        _estado.update(contas=contas, lido_em=mod, atualizado_em=d.get("atualizado_em"))
+        listas = _juntar_listas(d.get("listas") if isinstance(d.get("listas"), dict) else {}, contas=contas.values())
+        _estado.update(contas=contas, listas=listas, lido_em=mod, atualizado_em=d.get("atualizado_em"))
         log.info("Cadastro de contas carregado: %d contas", len(contas))
 
 
 def lista():
     carregar()
     return {"contas": sorted(_estado["contas"].values(), key=lambda c: normaliza(c["conta"])),
-            "planos": PLANOS, "atualizadoEm": _estado["atualizado_em"]}
+            "listas": _estado["listas"], "planos": PLANOS, "atualizadoEm": _estado["atualizado_em"]}
 
 
 # ------------------------------------------------------------------ edição
-def salvar(d, ip=None):
-    """Inclui ou altera uma conta. d["original"]: nome anterior, quando a conta foi renomeada."""
+def salvar(d, ip=None, existe_no_banco=False):
+    """Classifica uma conta. Conta que ainda não está no arquivo só entra se existir no SISMOURA
+    (existe_no_banco, conferido por quem chama). O nome da conta não muda por aqui."""
     with _trava:
         carregar()
         contas = dict(_estado["contas"])
-        original = normaliza(d.get("original") or d.get("conta"))
-        anterior = contas.get(original)
-        nova = _limpar(d, anterior)
-        chave = normaliza(nova["conta"])
-        if chave != original and chave in contas:
-            raise ErroCadastro(f'já existe a conta "{contas[chave]["conta"]}" no cadastro')
-        if anterior and chave != original:
-            del contas[original]
+        chave = normaliza(d.get("conta"))
+        anterior = contas.get(chave)
+        if not anterior and not existe_no_banco:
+            raise ErroCadastro("essa conta contábil não existe no SISMOURA desta unidade")
+        nova = _padronizar(_limpar({**d, "conta": anterior["conta"] if anterior else d.get("conta")}, anterior),
+                           _estado["listas"])
         if anterior == nova:
             return nova
         contas[chave] = nova
@@ -202,27 +244,45 @@ def salvar(d, ip=None):
             mud = [f"{k}: {anterior.get(k)!r} -> {nova.get(k)!r}" for k in nova if anterior.get(k) != nova.get(k)]
             _registrar(f'alterou "{anterior["conta"]}": {"; ".join(mud)}', ip)
         else:
-            _registrar(f'incluiu "{nova["conta"]}": {nova}', ip)
+            _registrar(f'classificou "{nova["conta"]}": {nova}', ip)
         return nova
 
 
+def remover_da_lista(campo, valor, ip=None):
+    """Tira um valor da lista de opções (só se nenhuma conta usa)."""
+    if campo not in CAMPOS_LISTA:
+        raise ErroCadastro("campo inválido")
+    with _trava:
+        carregar()
+        usado = [c["conta"] for c in _estado["contas"].values() if normaliza(c.get(campo)) == normaliza(valor)]
+        if usado:
+            raise ErroCadastro(f'"{valor}" ainda é usado em {len(usado)} conta(s), como {usado[0]}')
+        listas = {k: [v for v in vs if not (k == campo and normaliza(v) == normaliza(valor))]
+                  for k, vs in _estado["listas"].items()}
+        _gravar(dict(_estado["contas"]), listas)
+        _registrar(f'tirou "{valor}" da lista de {campo}', ip)
+        return listas
+
+
 def excluir(conta, ip=None):
+    """Limpa a classificação da conta (a conta continua existindo no SISMOURA)."""
     with _trava:
         carregar()
         contas = dict(_estado["contas"])
         c = contas.pop(normaliza(conta), None)
         if not c:
-            raise ErroCadastro("conta não encontrada no cadastro")
+            raise ErroCadastro("essa conta não tem classificação")
         _backup("dia")
         _gravar(contas)
-        _registrar(f'excluiu "{c["conta"]}": {c}', ip)
+        _registrar(f'limpou a classificação de "{c["conta"]}": {c}', ip)
 
 
 # ------------------------------------------------------------------ exportação
 def exportar_json():
     carregar()
     lista_ = sorted(_estado["contas"].values(), key=lambda c: normaliza(c["conta"]))
-    return json.dumps({"versao": 1, "exportado_em": datetime.now().isoformat(timespec="seconds"), "contas": lista_},
+    return json.dumps({"versao": 1, "exportado_em": datetime.now().isoformat(timespec="seconds"),
+                       "listas": _estado["listas"], "contas": lista_},
                       ensure_ascii=False, indent=1).encode("utf-8")
 
 
@@ -292,6 +352,7 @@ def _ler_json(conteudo):
     itens = d.get("contas") if isinstance(d, dict) else d
     if not isinstance(itens, list):
         raise ErroCadastro('o JSON precisa ter a lista "contas"')
+    listas = d.get("listas") if isinstance(d, dict) and isinstance(d.get("listas"), dict) else {}
     contas, avisos = [], []
     for n, c in enumerate(itens, 1):
         if not isinstance(c, dict) or not _texto(c.get("conta")):
@@ -304,7 +365,7 @@ def _ler_json(conteudo):
             avisos.append(f"item {n}: {e}; ficou sem plano")
             c["plano"] = ""
         contas.append(c)
-    return contas, avisos
+    return contas, avisos, listas
 
 
 def importar(conteudo, nome_arquivo, modo="mesclar", previa=True, ip=None):
@@ -313,8 +374,9 @@ def importar(conteudo, nome_arquivo, modo="mesclar", previa=True, ip=None):
     modo "substituir": o cadastro passa a ser exatamente o do arquivo.
     previa=True só calcula o que mudaria, sem gravar."""
     nome = (nome_arquivo or "").lower()
+    listas_arquivo = {}
     if nome.endswith(".json"):
-        lidas, avisos = _ler_json(conteudo)
+        lidas, avisos, listas_arquivo = _ler_json(conteudo)
     elif nome.endswith((".xlsx", ".xlsm")):
         try:
             lidas, avisos = _ler_xlsx(conteudo)
@@ -339,7 +401,7 @@ def importar(conteudo, nome_arquivo, modo="mesclar", previa=True, ip=None):
             if k in novas and modo == "substituir":
                 repetidas += 1
             base = atuais.get(k) if modo == "mesclar" else None
-            novas[k] = _limpar(d, base)
+            novas[k] = _padronizar(_limpar(d, base), _estado["listas"])
         incluidas = [k for k in novas if k not in atuais]
         alteradas = [k for k in novas if k in atuais and novas[k] != atuais[k]]
         removidas = [k for k in atuais if k not in novas]
@@ -358,7 +420,7 @@ def importar(conteudo, nome_arquivo, modo="mesclar", previa=True, ip=None):
         if previa:
             return resumo
         resumo["backup"] = _backup("importacao")
-        _gravar(novas)
+        _gravar(novas, _juntar_listas(_estado["listas"] if modo == "mesclar" else {}, listas_arquivo))
         _registrar(f"importou {nome_arquivo} ({modo}): {len(incluidas)} incluída(s), {len(alteradas)} alterada(s), "
                    f"{len(removidas)} removida(s); backup {resumo['backup']}", ip)
         return resumo

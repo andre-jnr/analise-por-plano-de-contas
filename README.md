@@ -8,7 +8,7 @@ Painel de análise de custos. Mostra o que foi pago e o que falta pagar, separad
 | **Custos fixos** (`CUSTO FIXO`) | Despesas que se repetem todo mês, vendendo muito ou pouco | salários, aluguel, energia, internet, sistema, vale-transporte |
 | **Ativos (revenda e produção)** (`ATIVO (COMPRAS)`) | Compras de mercadoria para revender e insumos de produção | fornecedores de carnes, FLV, bebidas, frios, transferências do CD, padaria, temperados |
 
-O plano de cada conta contábil vem do **cadastro de contas** (`dados/classificacao.json`), editado na aba **Contas contábeis** do próprio painel. Além do plano, cada conta tem a **classificação** (PRODUTOS PARA REVENDA ou DESPESAS OPERACIONAIS), o **grupo**, que junta contas parecidas, e a marcação **fora do gerencial**.
+O plano de cada conta contábil vem da **classificação das contas** (`dados/classificacao.json`), feita na aba **Classificação das contas** do próprio painel, a partir das contas que já existem no SISMOURA. Além do plano, cada conta tem a **classificação** (PRODUTOS PARA REVENDA ou DESPESAS OPERACIONAIS), o **grupo**, que junta contas parecidas, e a marcação **fora do gerencial**.
 
 Os dados vêm ao vivo do SISMOURA, somente leitura.
 
@@ -88,27 +88,29 @@ No topo, escolha o período (mês inicial e final, ou os atalhos 3, 6 e 12 meses
 | **Evolução mensal** | Valor de cada mês e a variação para o mês anterior, por plano, conta, grupo ou fornecedor. Mostra os maiores aumentos e reduções entre dois meses à escolha. |
 | **Semanal** | Pago por semana (segunda a domingo), por plano, conta, grupo ou fornecedor. |
 | **Fornecedores** | Total por fornecedor, número de pagamentos, percentual, média, conta principal, último pagamento e a variação entre dois meses. |
-| **Contas contábeis** (Cadastro) | O cadastro das contas: plano de contas, classificação, grupo e fora do gerencial. Também importa e exporta o cadastro. Veja abaixo. |
+| **Classificação das contas** (Configuração) | Classifica as contas contábeis do SISMOURA: plano de contas, classificação, grupo e fora do gerencial. Também importa e exporta a classificação. Veja abaixo. |
 
 Clicar numa conta, num fornecedor, num grupo ou num mês abre a aba **Pagamentos** já filtrada.
 
 O botão **‹** ao lado do nome, no menu lateral, **recolhe o menu**: ficam só os ícones, e o nome de cada aba aparece ao passar o mouse. O painel lembra a escolha.
 
-## Cadastro de contas contábeis
+## Classificação das contas
 
-A aba **Contas contábeis** (no fim do menu, em *Cadastro*) lista as contas do cadastro e também as que apareceram nos pagamentos da unidade mas ainda não estão cadastradas (situação **Sem cadastro**).
+As contas contábeis **não são criadas no painel**: elas vêm do SISMOURA da unidade (tabela `Conta_Contabil`, as que aceitam lançamento a pagar e as que já têm títulos). A aba **Classificação das contas** (no fim do menu, em *Configuração*) só guarda, para cada conta do banco, como ela entra no painel.
 
+- **Situações:** **Classificada**, **Sem plano** (classificada, mas sem plano de contas), **Não classificada** (existe no SISMOURA e ainda não tem classificação) e **Não existe nesta unidade** (classificada, mas a conta não existe no banco da unidade escolhida). Esta última fica escondida quando a aba abre; tire o filtro "Situação" para vê-la.
 - **Mudar rápido:** troque o **plano de contas**, a **classificação** ou a marcação **fora do gerencial** direto na tabela. Grava na hora, e todas as abas se atualizam sem consultar o banco de novo.
-- **Editar tudo:** clique na linha para abrir a janela da conta. Nela dá para mudar o nome, o plano, a classificação, o grupo, o orçamento, "para relatório do CD" e "para relatório geral", ou excluir a conta do cadastro (pede um segundo clique).
-- **Nova conta:** o nome tem que ser igual ao do SISMOURA. A comparação ignora maiúsculas, acentos e espaços.
-- **Para classificar:** o cartão e o link "Classificar agora" do aviso amarelo filtram as contas sem cadastro ou sem plano. Os outros cartões filtram por plano e por "fora do gerencial".
-- **Exportar Excel / Exportar JSON:** baixam o cadastro inteiro. O Excel tem as mesmas colunas da antiga planilha (PAGAMENTOS, GRUPO, PLANO DE CONTAS, CLASSIFICAÇÃO, ORÇAMENTO, PARA RELATÓRIO DO CD e PARA RELATÓRIO GERAL), mais FORA DO GERENCIAL. Por isso também serve para atualizar a planilha do *Relatório gerencial HTML*.
+- **Classificar tudo:** clique na linha para abrir a janela da conta. O nome e o código vêm do SISMOURA e não mudam. Nela você escolhe o plano, a classificação, o grupo, o orçamento, "para relatório do CD" e "para relatório geral". **Limpar classificação** apaga só a classificação (pede um segundo clique). A conta continua no SISMOURA.
+- **Listas de valores:** classificação, grupo, orçamento, relatório do CD e relatório geral mostram os valores que já existem e quantas contas usam cada um. Digite para filtrar. Se o valor não existir, aparece **Criar "…"**: ao salvar, ele entra na lista e fica disponível nas próximas vezes. Maiúsculas e acentos diferentes não criam um valor repetido, porque vale a grafia que já está na lista. Um valor que nenhuma conta usa pode sair da lista pelo **×**.
+- **Atualizar do SISMOURA:** busca de novo as contas do banco, por exemplo depois de criar uma conta contábil no SISMOURA.
+- **Para classificar:** o cartão e o link "Classificar agora" do aviso amarelo filtram as contas não classificadas ou sem plano que têm valor pago no período ou em aberto. Os outros cartões filtram por plano, "não classificadas", "fora do gerencial" e "de outras unidades".
+- **Exportar Excel / Exportar JSON:** baixam a classificação inteira. O JSON leva também as listas de valores. O Excel tem as mesmas colunas da antiga planilha (PAGAMENTOS, GRUPO, PLANO DE CONTAS, CLASSIFICAÇÃO, ORÇAMENTO, PARA RELATÓRIO DO CD e PARA RELATÓRIO GERAL), mais FORA DO GERENCIAL. Por isso também serve para atualizar a planilha do *Relatório gerencial HTML*.
 - **Importar:** aceita o `.json` ou o `.xlsx` exportados e também a planilha antiga. Antes de gravar, mostra quantas contas serão incluídas, alteradas e removidas.
   - **Mesclar:** atualiza e inclui as contas do arquivo e mantém as outras. As colunas que o arquivo não tem não mudam.
-  - **Substituir tudo:** o cadastro fica igual ao arquivo.
+  - **Substituir tudo:** a classificação fica igual ao arquivo.
   - Um plano que não seja custo variável, custo fixo ou ativo deixa a conta sem plano, e a prévia avisa.
 
-O cadastro vale para todas as unidades, porque as contas têm o mesmo nome em todos os bancos.
+A classificação vale para todas as unidades, porque as contas têm o mesmo nome em todos os bancos (o código pode mudar de uma unidade para outra; por isso a ligação é pelo nome).
 
 **Segurança dos dados do cadastro**
 - Antes de cada importação, e na primeira alteração de cada dia, o cadastro é copiado para `dados/backups/classificacao_AAAA-MM-DD_HHMMSS.json`. Para voltar atrás, importe um backup com **Substituir tudo**, ou copie o arquivo de volta para `dados/classificacao.json`.
@@ -163,7 +165,7 @@ backend/exportar.py       geração do .xlsx das tabelas
 dados/classificacao.json  cadastro das contas contábeis (backups em dados/backups/)
 logs/cadastro.log         registro das alterações do cadastro
 web/                      página (HTML, CSS e JS). É a única pasta entregue ao navegador
-web/js/cadastro.js        aba Contas contábeis
+web/js/cadastro.js        aba Classificação das contas
 ```
 
 ## Segurança

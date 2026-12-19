@@ -190,10 +190,50 @@ def api_contas():
         return _json({"erro": str(e)}, 500)
 
 
+def _contas_banco(unidade, atualizar=False):
+    """Contas contábeis do SISMOURA da unidade (em cache, como os pagamentos)."""
+    dados, _ = _em_cache(("contas_banco", unidade["id"]),
+                         lambda: _com_conexao(unidade, consultas.contas_banco), atualizar)
+    return dados
+
+
+@app.get("/api/contas-banco")
+def api_contas_banco():
+    unidade = _unidade()
+    if not unidade:
+        return _json({"erro": "Unidade não configurada no .env."}, 400)
+    try:
+        contas = _contas_banco(unidade, request.args.get("atualizar") == "1")
+    except ErroBanco as e:
+        return _json({"erro": f"Não foi possível ler as contas contábeis do SISMOURA ({unidade['nome']}): {e}."}, 502)
+    return _json({"unidade": {"id": unidade["id"], "nome": unidade["nome"]}, "contas": contas})
+
+
 @app.post("/api/contas")
 def api_contas_salvar():
+    """Classifica uma conta. Só aceita conta que existe no SISMOURA da unidade (ou que já tem classificação)."""
     d = request.get_json(silent=True) or {}
-    return _alteracao(lambda: _json({"conta": cadastro.salvar(d, request.remote_addr)}))
+    unidade = UNIDADES_POR_ID.get(str(d.get("unidade") or "").lower()) or (UNIDADES[0] if len(UNIDADES) == 1 else None)
+
+    def salvar():
+        do_banco = None
+        if unidade:
+            try:
+                do_banco = next((c for c in _contas_banco(unidade)
+                                 if cadastro.normaliza(c["conta"]) == cadastro.normaliza(d.get("conta"))), None)
+            except ErroBanco as e:
+                raise cadastro.ErroCadastro(f"não foi possível conferir a conta no SISMOURA ({e})") from None
+        if do_banco:
+            d["conta"] = do_banco["conta"]  # grava com o nome exato do SISMOURA
+        conta = cadastro.salvar(d, request.remote_addr, existe_no_banco=bool(do_banco))
+        return _json({"conta": conta, "listas": cadastro.lista()["listas"]})
+    return _alteracao(salvar)
+
+
+@app.post("/api/contas/listas/remover")
+def api_contas_lista_remover():
+    d = request.get_json(silent=True) or {}
+    return _alteracao(lambda: _json({"listas": cadastro.remover_da_lista(d.get("campo"), d.get("valor"), request.remote_addr)}))
 
 
 @app.post("/api/contas/excluir")

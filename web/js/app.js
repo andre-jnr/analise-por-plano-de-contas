@@ -20,7 +20,8 @@
     dados: null, pagos: [], abertos: [], meses: [], hoje: null, mesAtual: null,
     plano: localStorage.getItem("plano") || "CUSTO VARIAVEL",
     incluirFora: localStorage.getItem("incluirFora") === "1",
-    contas: new Map(), // cadastro das contas contábeis: nome normalizado -> conta
+    contas: new Map(), // classificação das contas contábeis: nome normalizado -> conta
+    listas: {},        // valores já usados (classificação, grupo, orçamento...): campo -> [valores]
     aba: "visao", evolucaoPor: "conta", semanalPor: "plano", comparar: null,
   };
   const $ = (sel) => document.querySelector(sel);
@@ -66,8 +67,9 @@
   /** Mesma regra do servidor: maiúsculas, sem acentos e sem espaços. */
   const chaveConta = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, "").toUpperCase();
 
-  function definirCadastro(lista) {
+  function definirCadastro(lista, listas) {
     S.contas = new Map(lista.map((c) => [chaveConta(c.conta), c]));
+    if (listas) S.listas = listas;
   }
 
   /** Aplica o cadastro (plano, classificação, grupo, fora do gerencial) em cada pagamento e título. */
@@ -82,7 +84,7 @@
     }
   }
 
-  /** Chamado pela aba Contas contábeis depois de uma alteração: refaz as contas de todas as abas. */
+  /** Chamado pela aba Classificação das contas depois de uma alteração: refaz as contas de todas as abas. */
   function aoMudarCadastro({ redesenharContas = true } = {}) {
     classificar();
     renderTudo({ menos: redesenharContas ? null : "contas" });
@@ -95,7 +97,7 @@
     try {
       const [config, contas] = await Promise.all([api("/api/config"), api("/api/contas")]);
       S.config = config;
-      definirCadastro(contas.contas);
+      definirCadastro(contas.contas, contas.listas);
       S.contasAtualizadas = window.Cadastro.horario(contas.atualizadoEm);
     } catch (e) {
       mostrarErro(e.message);
@@ -301,7 +303,7 @@
     const lista = [...sem.values()].sort((a, b) => b.total - a.total);
     el.innerHTML = `<div class="alerta">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 21h22L12 2Zm0 6 .1 7h-.2L12 8Zm-1 9h2v2h-2v-2Z"/></svg>
-      <div><b>${lista.length} conta${lista.length > 1 ? "s" : ""} contábe${lista.length > 1 ? "is" : "l"} sem plano de contas no cadastro</b>
+      <div><b>${lista.length} conta${lista.length > 1 ? "s" : ""} contábe${lista.length > 1 ? "is" : "l"} sem plano de contas</b>
       (${fmtMoeda(soma(lista, (x) => x.total))} no período). Elas aparecem como "Não classificado" em <i>Todos</i>.
       <a href="#contas" class="alerta-acao" data-sem-plano>Classificar agora →</a>
       <span class="alerta-lista">${lista.slice(0, 8).map((x) => `${esc(x.chave)} (${fmtCompacto(x.total)})`).join(" · ")}${lista.length > 8 ? " …" : ""}</span></div></div>`;

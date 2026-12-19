@@ -36,9 +36,9 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h2v10H4Zm4 0V6h2v14H8Zm4 0v-8h2v8h-2Zm4 0V4h2v16h-2Z"/></svg><span>Semanal</span></a>
       <a href="#fornecedores" class="nav-item" data-aba="fornecedores" title="Fornecedores">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7 12 3l9 4v2H3V7Zm2 4h2v7H5v-7Zm4 0h2v7H9v-7Zm4 0h2v7h-2v-7Zm4 0h2v7h-2v-7ZM3 20h18v2H3v-2Z"/></svg><span>Fornecedores</span></a>
-      <span class="nav-secao">Cadastro</span>
-      <a href="#contas" class="nav-item" data-aba="contas" title="Contas contábeis">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v4H4V4Zm0 6h7v10H4V10Zm9 0h7v4h-7v-4Zm0 6h7v4h-7v-4Z"/></svg><span>Contas contábeis</span></a>
+      <span class="nav-secao">Configuração</span>
+      <a href="#contas" class="nav-item" data-aba="contas" title="Classificação das contas">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v4H4V4Zm0 6h7v10H4V10Zm9 0h7v4h-7v-4Zm0 6h7v4h-7v-4Z"/></svg><span>Classificação das contas</span></a>
     </nav>
     <div class="lateral-rodape">
       <button type="button" id="btn-tema" class="btn-tema">
@@ -200,13 +200,17 @@
       </div>
       <div id="tb-fornecedores"></div>
     </section>
-    <!-- Contas contábeis (cadastro) -->
+    <!-- Classificação das contas contábeis do SISMOURA -->
     <section id="aba-contas" class="aba" hidden>
       <div class="barra-controles barra-cadastro">
-        <p class="texto-ajuda">O cadastro diz o plano de contas, a classificação e o grupo de cada conta contábil. Vale para todas as unidades e é gravado em <code>dados/classificacao.json</code>.</p>
+        <div class="texto-ajuda">
+          <p>As contas contábeis vêm do SISMOURA da unidade: aqui só se escolhe o plano de contas, a classificação e o grupo de cada uma para o painel.
+            A classificação vale para todas as unidades e é gravada em <code>dados/classificacao.json</code>.</p>
+          <p id="status-contas"></p>
+        </div>
         <div class="acoes-cadastro">
-          <button type="button" id="btn-nova-conta" class="btn btn-primario">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6V5Z"/></svg>Nova conta</button>
+          <button type="button" id="btn-atualizar-contas" class="btn btn-fantasma" title="Busca de novo as contas contábeis no SISMOURA">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.7 6.3A8 8 0 1 0 20 12h-2a6 6 0 1 1-1.8-4.2L13 11h7V4l-2.3 2.3Z"/></svg>Atualizar do SISMOURA</button>
           <button type="button" id="btn-importar-contas" class="btn btn-fantasma">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V10.4l-3.3 3.3-1.4-1.4L12 7.6l4.7 4.7-1.4 1.4-3.3-3.3V21h-2ZM5 3h14v2H5V3Z"/></svg>Importar</button>
           <a class="btn btn-fantasma" href="/api/contas/exportar?formato=xlsx" download>
