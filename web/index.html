@@ -13,32 +13,38 @@
       <span class="marca-icone" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M4 19V9h3v10H4Zm6.5 0V5h3v14h-3ZM17 19v-7h3v7h-3Z"/></svg>
       </span>
-      <div>
+      <div class="marca-texto">
         <strong>Análise de custos</strong>
         <small id="unidade-nome">…</small>
       </div>
+      <button type="button" id="btn-recolher" class="btn-recolher" aria-label="Recolher o menu" title="Recolher o menu" aria-expanded="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3 16.1 6.7 10.8 12l5.3 5.3-1.4 1.4L8 12l6.7-6.7Z"/></svg>
+      </button>
     </div>
     <nav>
-      <a href="#visao" class="nav-item" data-aba="visao">
+      <a href="#visao" class="nav-item" data-aba="visao" title="Visão geral">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4V4Zm9 0h7v4h-7V4ZM4 13h7v7H4v-7Zm9-3h7v10h-7V10Z"/></svg><span>Visão geral</span></a>
-      <a href="#pagamentos" class="nav-item" data-aba="pagamentos">
+      <a href="#pagamentos" class="nav-item" data-aba="pagamentos" title="Pagamentos">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2H4V5Zm0 6h16v2H4v-2Zm0 6h16v2H4v-2Z"/></svg><span>Pagamentos</span></a>
-      <a href="#resumo" class="nav-item" data-aba="resumo">
+      <a href="#resumo" class="nav-item" data-aba="resumo" title="Resumo por conta">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5V3Zm2 2v14h10V8h-3V5H7Zm2 6h6v2H9v-2Zm0 4h6v2H9v-2Z"/></svg><span>Resumo por conta</span></a>
-      <a href="#apagar" class="nav-item" data-aba="apagar">
+      <a href="#apagar" class="nav-item" data-aba="apagar" title="Pagas e a pagar">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3v17H4V4h3V2Zm11 8H6v9h12v-9Zm-9 2h2v2H9v-2Zm4 0h2v2h-2v-2Z"/></svg><span>Pagas e a pagar</span></a>
-      <a href="#evolucao" class="nav-item" data-aba="evolucao">
+      <a href="#evolucao" class="nav-item" data-aba="evolucao" title="Evolução mensal">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 7-7v4h2V4h-8v2h4l-5 5-4-4-7.4 7.4L3 17Z"/></svg><span>Evolução mensal</span></a>
-      <a href="#semanal" class="nav-item" data-aba="semanal">
+      <a href="#semanal" class="nav-item" data-aba="semanal" title="Semanal">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h2v10H4Zm4 0V6h2v14H8Zm4 0v-8h2v8h-2Zm4 0V4h2v16h-2Z"/></svg><span>Semanal</span></a>
-      <a href="#fornecedores" class="nav-item" data-aba="fornecedores">
+      <a href="#fornecedores" class="nav-item" data-aba="fornecedores" title="Fornecedores">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7 12 3l9 4v2H3V7Zm2 4h2v7H5v-7Zm4 0h2v7H9v-7Zm4 0h2v7h-2v-7Zm4 0h2v7h-2v-7ZM3 20h18v2H3v-2Z"/></svg><span>Fornecedores</span></a>
+      <span class="nav-secao">Cadastro</span>
+      <a href="#contas" class="nav-item" data-aba="contas" title="Contas contábeis">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v4H4V4Zm0 6h7v10H4V10Zm9 0h7v4h-7v-4Zm0 6h7v4h-7v-4Z"/></svg><span>Contas contábeis</span></a>
     </nav>
     <div class="lateral-rodape">
       <button type="button" id="btn-tema" class="btn-tema">
         <svg class="ic-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.3A8 8 0 0 1 8.7 4 8 8 0 1 0 20 15.3Z"/></svg>
         <svg class="ic-sol" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10ZM11 1h2v3h-2V1Zm0 19h2v3h-2v-3ZM1 11h3v2H1v-2Zm19 0h3v2h-3v-2ZM4.2 2.8l2.1 2.1-1.4 1.4-2.1-2.1 1.4-1.4Zm13.4 13.4 2.1 2.1-1.4 1.4-2.1-2.1 1.4-1.4ZM2.8 19.8l2.1-2.1 1.4 1.4-2.1 2.1-1.4-1.4ZM16.2 6.3l2.1-2.1 1.4 1.4-2.1 2.1-1.4-1.4Z"/></svg>
-        <span>Tema</span>
+        <span class="btn-tema-texto">Tema</span>
       </button>
       <span id="atualizado" class="atualizado"></span>
     </div>
@@ -85,7 +91,7 @@
         <button type="button" class="plano-opcao" data-plano="ATIVO (COMPRAS)"><i class="pa"></i>Ativos <small>revenda e produção</small></button>
         <button type="button" class="plano-opcao" data-plano="TODOS"><i class="pt"></i>Todos</button>
       </div>
-      <label class="interruptor" title="Empréstimos, investimentos, distribuição de sócios... (CONTAS_FORA no .env)">
+      <label class="interruptor" title="Empréstimos, investimentos, distribuição de sócios... (marcadas como Fora do gerencial em Contas contábeis)">
         <input type="checkbox" id="incluir-fora">
         <span class="trilho" aria-hidden="true"></span>
         Incluir contas fora do gerencial
@@ -194,11 +200,30 @@
       </div>
       <div id="tb-fornecedores"></div>
     </section>
+    <!-- Contas contábeis (cadastro) -->
+    <section id="aba-contas" class="aba" hidden>
+      <div class="barra-controles barra-cadastro">
+        <p class="texto-ajuda">O cadastro diz o plano de contas, a classificação e o grupo de cada conta contábil. Vale para todas as unidades e é gravado em <code>dados/classificacao.json</code>.</p>
+        <div class="acoes-cadastro">
+          <button type="button" id="btn-nova-conta" class="btn btn-primario">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6V5Z"/></svg>Nova conta</button>
+          <button type="button" id="btn-importar-contas" class="btn btn-fantasma">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V10.4l-3.3 3.3-1.4-1.4L12 7.6l4.7 4.7-1.4 1.4-3.3-3.3V21h-2ZM5 3h14v2H5V3Z"/></svg>Importar</button>
+          <a class="btn btn-fantasma" href="/api/contas/exportar?formato=xlsx" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.6l3.3-3.3 1.4 1.4L12 16.4l-4.7-4.7 1.4-1.4 3.3 3.3V3h2ZM5 19h14v2H5v-2Z"/></svg>Exportar Excel</a>
+          <a class="btn btn-fantasma" href="/api/contas/exportar?formato=json" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.6l3.3-3.3 1.4 1.4L12 16.4l-4.7-4.7 1.4-1.4 3.3 3.3V3h2ZM5 19h14v2H5v-2Z"/></svg>Exportar JSON</a>
+        </div>
+      </div>
+      <div class="kpis" id="kpis-contas"></div>
+      <div id="tb-contas"></div>
+    </section>
   </main>
 
   <script src="/js/util.js"></script>
   <script src="/js/tabela.js"></script>
   <script src="/js/graficos.js"></script>
+  <script src="/js/cadastro.js"></script>
   <script src="/js/app.js"></script>
 </body>
 </html>

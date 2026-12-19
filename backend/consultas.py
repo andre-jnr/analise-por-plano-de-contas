@@ -2,13 +2,12 @@
 
 Pagamentos: Contas_Pagar com Pago = 'S', não excluídas (Data_Exclusao nula), por Data_Pagamento no período.
 A pagar:    Contas_Pagar não pagas e não excluídas, por Data_Vencimento (todas as que estão em aberto).
-Cada linha recebe o plano de contas, o grupo e a classificação da planilha de classificação.
-Os totais, filtros e comparações são feitos no navegador.
+
+O plano de contas, a classificação e o grupo de cada conta vêm do cadastro (dados/classificacao.json)
+e são aplicados no navegador: assim uma alteração no cadastro aparece na hora, sem consultar o banco.
+Os totais, filtros e comparações também são feitos no navegador.
 """
 from datetime import date, datetime
-
-from . import classificacao
-from .config import CONTAS_FORA, normaliza
 
 ORIGEM = """CASE
          WHEN CAST(cp.Conta_Corrente AS VARCHAR(20)) = '2' THEN 'Transferência'
@@ -43,9 +42,8 @@ ORDER BY cp.Data_Vencimento, cp.Codigo"""
 
 # Ordem das colunas das linhas enviadas ao navegador (listas, para o JSON ficar leve)
 CAMPOS_PAGOS = ["codigo", "fornecedor", "cod_fornecedor", "conta", "emissao", "pagamento", "vencimento",
-                "valor", "observacao", "origem", "classificacao", "plano", "grupo", "fora"]
-CAMPOS_ABERTOS = ["codigo", "fornecedor", "cod_fornecedor", "conta", "emissao", "vencimento",
-                  "valor", "observacao", "classificacao", "plano", "grupo", "fora"]
+                "valor", "observacao", "origem"]
+CAMPOS_ABERTOS = ["codigo", "fornecedor", "cod_fornecedor", "conta", "emissao", "vencimento", "valor", "observacao"]
 
 
 def _iso(v):
@@ -59,40 +57,24 @@ def _txt(v):
 
 
 def _comum(r):
-    conta = _txt(r["Conta"]) or "SEM CONTA CONTÁBIL"
-    c = classificacao.da_conta(conta)
-    return conta, c, 1 if normaliza(conta) in CONTAS_FORA else 0
+    return [int(r["Codigo"]), _txt(r["Fornecedor"]) or "SEM FORNECEDOR",
+            int(r["Codigo_Fornecedor"]) if r["Codigo_Fornecedor"] is not None else None,
+            _txt(r["Conta"]) or "SEM CONTA CONTÁBIL"]
 
 
 def pagos(con, ini, fim):
     """Pagamentos com data de pagamento em [ini, fim)."""
-    linhas = []
-    for r in con.consultar(SQL_PAGOS, (datetime.combine(ini, datetime.min.time()),
-                                       datetime.combine(fim, datetime.min.time()))):
-        conta, c, fora = _comum(r)
-        linhas.append([
-            int(r["Codigo"]), _txt(r["Fornecedor"]) or "SEM FORNECEDOR",
-            int(r["Codigo_Fornecedor"]) if r["Codigo_Fornecedor"] is not None else None,
-            conta, _iso(r["Data_Emissao"]), _iso(r["Data_Pagamento"]), _iso(r["Data_Vencimento"]),
-            round(float(r["Valor"] or 0), 2), _txt(r["Observacao"]), r["Origem"],
-            c["classificacao"], c["plano"], c["grupo"], fora,
-        ])
-    return linhas
+    params = (datetime.combine(ini, datetime.min.time()), datetime.combine(fim, datetime.min.time()))
+    return [_comum(r) + [_iso(r["Data_Emissao"]), _iso(r["Data_Pagamento"]), _iso(r["Data_Vencimento"]),
+                         round(float(r["Valor"] or 0), 2), _txt(r["Observacao"]), r["Origem"]]
+            for r in con.consultar(SQL_PAGOS, params)]
 
 
 def abertos(con):
     """Títulos em aberto (contas a pagar), vencidos e a vencer."""
-    linhas = []
-    for r in con.consultar(SQL_ABERTOS):
-        conta, c, fora = _comum(r)
-        linhas.append([
-            int(r["Codigo"]), _txt(r["Fornecedor"]) or "SEM FORNECEDOR",
-            int(r["Codigo_Fornecedor"]) if r["Codigo_Fornecedor"] is not None else None,
-            conta, _iso(r["Data_Emissao"]), _iso(r["Data_Vencimento"]),
-            round(float(r["Valor"] or 0), 2), _txt(r["Observacao"]),
-            c["classificacao"], c["plano"], c["grupo"], fora,
-        ])
-    return linhas
+    return [_comum(r) + [_iso(r["Data_Emissao"]), _iso(r["Data_Vencimento"]),
+                         round(float(r["Valor"] or 0), 2), _txt(r["Observacao"])]
+            for r in con.consultar(SQL_ABERTOS)]
 
 
 def dados(con, ini, fim):

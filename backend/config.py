@@ -46,7 +46,12 @@ TIMEOUT_BANCO = _int("DB_TIMEOUT", "60")
 MESES_MAX = max(1, _int("MESES_MAX", "24"))
 # Período que a tela abre (meses, contando o mês atual)
 MESES_PADRAO = max(1, _int("MESES_PADRAO", "3"))
-PLANILHA_CLASSIFICACAO = RAIZ / (os.getenv("PLANILHA_CLASSIFICACAO") or "dados/classificação_pagamentos.xlsx")
+# Cadastro das contas contábeis (plano de contas, classificação, grupo...), editado pela tela
+ARQUIVO_CONTAS = RAIZ / (os.getenv("ARQUIVO_CONTAS") or "dados/classificacao.json")
+# Planilha antiga: só é lida uma vez, para criar o cadastro quando o JSON ainda não existe
+PLANILHA_ANTIGA = RAIZ / "dados" / "classificação_pagamentos.xlsx"
+# Senha para alterar o cadastro pela tela (opcional). Vazia: qualquer um na rede pode alterar.
+SENHA_CADASTRO = os.getenv("SENHA_CADASTRO", "")
 
 
 def normaliza(s):
@@ -58,9 +63,9 @@ def normaliza(s):
     return re.sub(r"\s+", "", s).upper()
 
 
-# Contas fora do gerencial (empréstimos, investimentos, distribuição de sócios...). Separadas por ";".
-# Na tela elas só aparecem se a opção "Incluir contas fora do gerencial" for marcada.
-CONTAS_FORA = {normaliza(c) for c in os.getenv("CONTAS_FORA", "").split(";") if c.strip()}
+# Contas fora do gerencial usadas só ao criar o cadastro pela primeira vez (separadas por ";").
+# Depois disso, a marcação "Fora do gerencial" é feita na aba Contas contábeis.
+CONTAS_FORA_INICIAL = [c.strip() for c in os.getenv("CONTAS_FORA", "").split(";") if c.strip()]
 
 
 def _unidades():

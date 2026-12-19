@@ -1,0 +1,4666 @@
+{
+ "versao": 1,
+ "atualizado_em": "2026-12-19T12:18:11",
+ "contas": [
+  {
+   "conta": "ACORDO JUDICIAL",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ACORDO JUDICIAL TRABALHISTA",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ADEGA",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "ADESIVOS, EMBALAGENS, FITAS E BOBINAS",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ADESIVOS, ETIQUETAS, FITAS, BOBINAS E RIBBON",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ADESIVOS, ETIQUETAS, FITAS E BOBINAS",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ADIANTAMENTO DE FUNCIONARIO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ADIANTAMENTO DE SALARIO",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "ADIANTAMENTO SALARIAL",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "ADIANTAMENTO SERVIÇOS DE TERCEIROS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "AGUA E ESGOTO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "AGUA PARA CONSUMO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ALELO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEIS",
+   "grupo": "ALUGUEL",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEIS - PARQUE 10",
+   "grupo": "ALUGUEL",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEIS AJUDA DE CUSTO FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEL",
+   "grupo": "ALUGUEL",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEL AJUDA CUSTO FUNCIONARIO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEL DE VEÍCULOS",
+   "grupo": "VEICULOS E COMBUSTIVEIS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEL DO PONTO ELETRONICO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEL PARA FUNCIONÁRIO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEL PARA FUNCIONÁRIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ALUGUEL PONTA NEGRA",
+   "grupo": "ALUGUEL",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ALVARA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "ALVARÁ PONTA NEGRA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "ANOTAÇÕES DE RT -ART",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ANUIDADE",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ANUIDADE CRMV",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ASISTENCIA INFORMATICA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ASISTENCIA TECNICA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ASSESSORIA JURIDICA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ASSINATURA E MENSALIDADE DA INTERNET",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ASSINATURA E MENSALIDADE DE INTERNET",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ASSINATURA E MENSALIDAE DE INTERNET",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "BEBIDAS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "BENS DE NATUREZA PERMANENTE",
+   "grupo": "INVESTIMENTO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "BOMBONS PARA TROCO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "BONIFICAÇÃO",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "BONIFICAÇÃO FUNCIONARIOS",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "BONIFICAÇÃO PARA FUNCIONÁRIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CARGA DE GAS",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CARNES AUTO-SERVIÇO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "CARNES DE TERCEIROS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "CARTORIO/PROTESTOS",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CARVÃO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DIASTRIB.RESCISÕES ( CD)",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISSTRIBUIÇÃO - CRMV",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DIST. DEDETIZAÇÃO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB - SERVIÇO DE TERCEIROS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. - HONORÁRIOS CONTÁBEIS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. ALUGUEL FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. BALSA",
+   "grupo": "FRETES E CARRETOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. CERTIFICADO DIGITAL",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. COMISSÃO COMPRA DE GADO",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. DESPESA COM CARRO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. DESPESA SEGURANÇA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. EPI´S",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. FRETES E CARRETOS",
+   "grupo": "FRETES E CARRETOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. ICM‘S",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. IMPOSTO CSLL",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. IMPOSTO DE RENDA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. IMPOSTO IRPJ",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. IMPRESSÃO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. INVESTIMENTO NA LOJA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. MANISFESTO DE CARGA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. MANUTENÇÃO NO PRÉDIO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. MARCAS E PATENTES",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. MATERIAL DE EXPEDIENTE",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB.MATERIAL DE LIMPEZA (CD)",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. PLANO DE SAÚDE",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. RASTREAMENTO DE VEICULOS",
+   "grupo": "VEICULOS E COMBUSTIVEIS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIB. SALARIOS E ORDENADOS DO CD",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIBUIÇÃO COFINS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIBUIÇÃO DARF",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIBUIÇÃO DESPESAS COM VIAGEM",
+   "grupo": "FRETES E CARRETOS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIBUIÇÃO PIS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE DISTRIBUIÇÃO SALARIO E ORDENADO (CD)",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DE SISTRIB. FARDAMENTO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTR.ADESIVOS, EMBALAGEM , FITAS E BOBINAS",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRB. DESPESA C/ SEGURANÇA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB.ADIANTAMENTO DE SALARIO ( CD)",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. ALIMENTAÇÃO E REFEIÇÃO(CD)",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. ALUGUEL",
+   "grupo": "ALUGUEL",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. COMBUSTIVEL E LUBRIFICANTE (CD)",
+   "grupo": "VEICULOS E COMBUSTIVEIS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. DECIMO TERCEIRO 13 SALARIOS",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. DEPESA SEMANAL",
+   "grupo": "DESPESAS DIVERSAS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. DESPESA VIAGEM",
+   "grupo": "FRETES E CARRETOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. DIARIAS (CD)",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. ENERGIA ELETRICA ( CD)",
+   "grupo": "ENERGIA",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB.EXAMES ADMISSIONAL E DEMISSION (CD)",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. FERIAS FUNCIONARIOS ( CD)",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. FGTS ( CD)",
+   "grupo": "IMPOSTOS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. FRETE (CD )",
+   "grupo": "FRETES E CARRETOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. HONORARIOS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB.INSS (CD)",
+   "grupo": "IMPOSTOS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. INVESTIMENTO (CD)",
+   "grupo": "INVESTIMENTO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. IPVA (CD)",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB.MULTA DETRAN CD",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. PAGAMENTO DE GADO (CD)",
+   "grupo": "FORNECEDORES / GADO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "PAGAMENTO DE GADO",
+   "relatorio_geral": "PAGAMENTO DE GADO",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. PAGMENTO DE FORNECEDOR DO CD",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. SISTEMA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. SUFRAMA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. TAXA DE TED E DOC",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. TAXAS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIB. VALE TRANSPORTE ( CD)",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CENTRO DISTRIBCONSERV. VEICULOS E MAQUINARIOS (CD)",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CERTIDOES/ CARTORIO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CERTIFICADO DIGITAL",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "COFINS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "COMBUSTIVEL E LUBRIFICANTES",
+   "grupo": "VEICULOS E COMBUSTIVEIS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "COMBUSTUVEL E LUBRIFICANTE ( CD)",
+   "grupo": "VEICULOS E COMBUSTIVEIS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "COMPRA DE CARNES AUTO SERVIÇO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "COMPRA DE ELETRONICOS",
+   "grupo": "INVESTIMENTO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "COMPRA DE ETIQUETAS",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "COMPRAS PARA REVENDA",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "CONGELADOS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "CONSELHOS E ANUIDADE",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CONSERVACAO DE IMOVEIS",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CONSERVAÇÃO DO PREDIO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CONSÓRCIO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CONSORCIOS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CONSULTORIA E ASSESSORIA CONTADOR/VETERINARIO/WEB",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CONTRIBUICAO SINDICAL",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "CORREIOS",
+   "grupo": "FRETES E CARRETOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CRMV",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CRMV - PONTA NEGRA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "CSLL",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "CURSOS E TREINAMENTOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DARF",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "DEBITO CESTA PJ",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DEBITO DE SERVIÇOS COBRANÇA",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DECIMO TERCEIRO SALARIO",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "DECIMO TERCEIRO SALARIO (13º)",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "DEDETIZAÇÃO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESCARTAVÉIS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESCARTAVEIS, EMBALAGENS, BANDEJAS E FILME DE PVC",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESCARTAVEIS, EMBALAGENS e BANDEJAS",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESCARTAVEIS/ EMBALAGENS",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESENVOLVEDOR DE APLICATIVO / SISTEMA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA ALIMENTAÇÃO REFEIÇÃO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA C/ LIXO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA C/ SEGURANÇA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA C/ TEMPERADO",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM A COZINHA",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM ALARME E CAMERAS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM A PADARIA",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM COLETA DO LIXO FRIGORIFICO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM ESTACIONAMENTO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM FUNCIONARIO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM HOSPEDAGEM",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM INVESTIMENTO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM INVESTIMENTO DA LOJA",
+   "grupo": "INVESTIMENTO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM LANCHE PARA FUNCIONARIO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM LOCAÇÃO DE VEÍCULOS",
+   "grupo": "VEICULOS E COMBUSTIVEIS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM MANUNTENÇÃO DA LOJA PN",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM OBRA",
+   "grupo": "INVESTIMENTO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM O TEMPERADO",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM PADARIA",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM PASSAGEM",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COMPRA DE REMEDIO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM RECARGA TELEFONICA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA COM SEGURANÇA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA DE CONSORCIOS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA ESTACIONAMENTO MAO DE OBRA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA ESTACIONAMENTO MATERIAL DE CONSTRUÇÃO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA JC GARCIA",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "DESPESA MATERIAL PARA PRODUÇÃO TEMPERADOS",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA MEDICA",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA PARA PRODUÇÃO",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA PARA PRODUÇÃO TEMPERADOS",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA REFORMA DA LOJA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA RH",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS BANCARIAS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS C/ INTERNET",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM CAIXINHA",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM CONFEITARIA",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM CONSTRUÇÃO PONTA NEGRA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM COZINHA/REFEIÇÕES",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM EXAMES MEDICOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM FARDAMENTO P FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM INMETRO",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM LANCHONETE",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM MATERIAIS P/ LOJA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM PRODUÇÃO CONFEITARIA",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM REMEDIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS COM TEMPERADO",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS DA CAIXINHA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS DE CAIXINHA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS DE VIAGENS",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS DIVERSAS",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESA SEGURANÇA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DESPESAS FINANCEIRAS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DETETIZAÇÃO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DETETIZAÇÃO DA LOJA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DEVOLUÇÃO CLIENTE/ COBRANÇA INDEVIDA",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DEVOLUÇÃO DE DINHEIRO PARA CLIENTE/ PGTO DUPLICADO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DEVOLUÇÃO DE DINHEIRO PARA CLIENTE/ PIX/TED/DOC",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DEVOLUÇÃO DE MERCADORIA PELO CLIENTES",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DEVOLUÇÃO DE MERCADORIAS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DEVOLUÇÃO DE PIX",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DEVOLUÇÃO DINHEIRO/PIX PARA CLIENTE",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DEVOLUÇÃO PARA CLIENTES",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DIARIA",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "DIARIA DE PRESTADOR DE SERVIÇOS",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "DIARIAS",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "DISTRIBUIÇÃO DE SÓCIOS",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "DOAÇÃO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "DOCUMENTO DE CARRO/MOTO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "EMBALAGENS",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "EMBALAGENS E SACOLAS",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "EMPORIO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "EMPRESTIMO BANCO DO BRASIL",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": true
+  },
+  {
+   "conta": "EMPRESTIMO CONSIGNADO DO GOVERNO - FUNCIONARIOS",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "EMPRESTIMO DE FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "EMPRESTIMO NA CAIXA",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "EMPRESTIMO PARA FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ENERGIA (SERVIÇOS PRESTADOS)",
+   "grupo": "ENERGIA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ENERGIA ELÉTRICA",
+   "grupo": "ENERGIA",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ENERGIA ELETRICA - ESCOLINHA",
+   "grupo": "ENERGIA",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "EPI",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "EPIS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "ESTORNO CARTÃO/ PAGAMENTO DUPLICADO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "ETIQUETAS, DESCARTAVEIS, EMBALAGENS, FILMES PVC",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "EXAMES ADMISSIONAIS E DEMISSIONAIS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "EXAMES MEDICOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "FALCAO INDUSTRIA NF",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "FARDAMENTO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "FERIAS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "FGTS",
+   "grupo": "IMPOSTOS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "FGTS ESCOLINHA",
+   "grupo": "IMPOSTOS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "FINANCIAMENTO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "FLV",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FOLHA DE PAG. (PLANILHA DONA SILVIA)",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "FORNCEDOR GELO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR - CD",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR - LV",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR - MO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR - PN",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR - PQ10",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR - SJ",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR CARVAO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR CD",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR CD (CARNES)",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR CD (COMPRESSORES)",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR CD (EMBALAGENS)",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR DE BOI",
+   "grupo": "FORNECEDORES / GADO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "PAGAMENTO DE BOI CASADO",
+   "relatorio_geral": "PAGAMENTO DE BOI CASADO",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR DE GADO",
+   "grupo": "FORNECEDORES / GADO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "PAGAMENTO DE GADO",
+   "relatorio_geral": "PAGAMENTO DE GADO",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR LOJA PN",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR LOJA PQ10",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR LOJAS",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR LOJA SJ",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR LV",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR MO",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR MS",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR MS - CUSTO",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR MS - DESPESA",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR PN",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR PQ10",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR SJ",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "TRANSFERENCIAS RECEBIDAS",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FORNECEDOR TRASEIRO SERROTE",
+   "grupo": "FORNECEDORES / GADO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "PAGAMENTO DE TRASEIRO SERROTE",
+   "relatorio_geral": "PAGAMENTO DE TRASEIRO SERROTE",
+   "fora": false
+  },
+  {
+   "conta": "FRETES E CARRETOS",
+   "grupo": "FRETES E CARRETOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "FRIOS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FRUTOS DO MAR",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "FUNRURAL DE ABATE",
+   "grupo": "FORNECEDORES",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "GÁS",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "GELOS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "GELOS, SORVETES E POLPAS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "GELOS E SORVETES",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "GONDOLA",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "GUARDA NOTURNO/PORTARIA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "GUIA DE RECOLHIMENTO DA UNIAO - SUFRAMA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "GUIA DO INMETRO",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "HAVERES/ FRIGORIFICO PARA JC PART",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "HONORARIO DE VETERINARIO",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "HONORARIOS CONTABEIS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "HONORÁRIOS DE ADVOCACIA / ESCRITÓRIO",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "HONORARIOS DE ASSISTENCIA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "HONORARIOS DE JURÍDICOS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "HONORARIOS DE JURÍDICOS/ADVOCACIA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "HONORARIOS DE VETERINARIO",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "HONORARIOS VETERINARIO",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "HONORÁRIO VETERINARIO",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "HORAS EXTRAS E FERIADOS",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "ICMS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "ICMS PONTA NEGRA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "ICMS S/FRETE",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "ICMS ST",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IMOBILIZADOS",
+   "grupo": "INVESTIMENTO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "IMPOSTO",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IMPOSTO CSLL",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IMPOSTO DE RENDA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IMPOSTO IRPJ",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IMPOSTO RH",
+   "grupo": "IMPOSTOS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IMPOSTOS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IMPOSTOS FEDERAIS- MULTAS / PARCELAMENTOS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IMPOSTOS MUNICIPAIS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "INSS",
+   "grupo": "IMPOSTOS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "INSS - SOCIOS",
+   "grupo": "IMPOSTOS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "INSS ESCOLINHA",
+   "grupo": "IMPOSTOS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "INSTALAÇÃO / IMPLANTAÇÃO DE SISTEMA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "INSTALAÇÃO / IMPLANTAÇÃO DE SISTEMA/ SISMOURA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "INVESTIMENTO",
+   "grupo": "INVESTIMENTO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "INVESTIMENTO/ COMPRA DE IMÓVEL",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "INVESTIMENTO NA LOJA",
+   "grupo": "INVESTIMENTO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "INVESTIMENTO NO LIRIO DO VALE",
+   "grupo": "INVESTIMENTO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "IPTU",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IPTU PONTA NEGRA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IPVA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "IRPJ",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "ISS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "ITBI",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "JUROS Da CONTA GARANTIDA",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "JUROS SOBRE EMPRESTIMOS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "LANCHE",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "LANCHE P/ FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "LANCHE PARA FUNCIONÁRIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "LATICÍNIOS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "LAVAGEM DE CARRO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "LAVAGEM DE FARDAS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "LAVANDERIA / LAVAGEM DE FARDAMENTO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "LEASING",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "LICENCIAMENTO VEICULOS",
+   "grupo": "VEICULOS E COMBUSTIVEIS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "LOJA FLORES - 13º SALÁRIO",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "LOJA FLORES - CONTA DE ENERGIA",
+   "grupo": "ENERGIA",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "LOJA FLORES- REFORMA/OBRA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "LOJA FLORES - SALÁRIOS",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "LOJA FLORES FORNECEDOR",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "MANUT. MAQUINAS E EQUIPAMENTOS",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MANUTENÇÃO DE MOTO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MANUTENCAO DE SOFTWARE",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MANUTENÇÃO E CONSERV. DE VEÍCULOS",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MANUTENCAO E CONSERV.VEICULOS E MAQUIN",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MANUTENÇÃO E CONSERVAÇÃO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MANUTENÇÃO NA LOJA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAIS DE CAFE E LIMPEZA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAIS DE CONSERV E MANUT PREDIAL",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAIS DE ESCRITORIO E IMPRESSOS",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAIS DE ESCRITORIO E XEROX",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAIS DE LIMPEZA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAIS DE LIMPEZA E HIGIENE",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAL DE CONSTRUÇÃO",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAL DE CONSTRUÇÃO / OBRA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAL DE ESCRITÓRIO E IMPRESSO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAL DE EXPEDIENTE",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAL EXPEDIENTE",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAL PARA MANUTENÇÃO DA LOJA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAL PARA REFORMA DA LOJA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAS DE CONSUMO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MATERIAS DE USO E CONSUMO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MENSALIDADE DE SISTEMA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MENSALIDADE SISTEMA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "MORADA DO SOL - SEGUROS",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "MORADA SO SOL JUROS DE EMPRESTIMOS",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "MULTA IMPOSTOS ESTADUAIS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "MULTAS - AUTO DE INFRAÇÃO",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "MULTAS DIVERSAS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "MULTAS IMPOSTOS ESTADUAIS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "ORNAMENTAÇÃO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "OUTRAS DESPESAS",
+   "grupo": "OUTRAS DESPESAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "OUTRAS DESPESAS EVENTUAIS",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "OUTRAS RECEITAS EVENTUAIS",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DA LOJAS GARCIA E LOBO",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "PAGAMENTO DE BEBIDAS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE CARNES AUTO SERVIÇO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE CARNES DE TERCEIROS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE EMBALAGEM",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE EMBALAGEM E ACESSÓRIOS",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE EMPRESTIMO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE FLV",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE FORNECEDOR ( GADO)",
+   "grupo": "FORNECEDORES / GADO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "PAGAMENTO DE GADO",
+   "relatorio_geral": "PAGAMENTO DE GADO",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE FORNECEDOR BEBIDAS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE FORNECEDORES",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE FORNECEDORES DE PRODUTOS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE FORNECEDOR FLV",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PAGAMENTO DE HAVERES",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "PAGAMENTO PARA FORNECEDOR",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PÃO VENDAS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PAPELARIA",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PASSAGEM",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "PEIXES",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PEIXES E FRUTOS DO MAR",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PEIXES REGIONAIS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PENSÃO ALIMENTÍCIA",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "PIS",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "PIX/ DEVOLUÇÃO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PIX DEVOLUÇÃO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PLANO DE SAUDE",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "PLANO DE SAUDE (APENAS FUNCIONARIOS)",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "POLPAS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PRESTAÇÃO DE SERVIÇO DE TERCEIROS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PRESTAÇÃO DE SERVIÇOS TERCEIROS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PRODUÇÃO AÇOUGUE",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PRODUTOS DE TERCEIROS PADARIA",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "PROPAGANDA E PANFLETOS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PUBLICACOES EM JORNAIS, RADIOS, TV E REVISTAS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PUBLICACOES EM JORNAIS, RADIOS E REVISTAS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PUBLICACOES EM RADIOS, REVISTAS OU FAIXAS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "PUBLICIDADE",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "RASTREAMENTO",
+   "grupo": "VEICULOS E COMBUSTIVEIS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "RECARGA DE CELULAR",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "RECEITAS NÃO OPERACIONAIS",
+   "grupo": "",
+   "plano": "",
+   "classificacao": "",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "",
+   "fora": true
+  },
+  {
+   "conta": "REEMBOLSO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "REEMBOLSO DE DESPESAS",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "REFEIÇÃO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "REFEIÇÃO P/ FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "REFEIÇOES",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "REFORMA/OBRA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "REGISTRO DE MARCA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "REMEDIO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "REMEDIOS PARA FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "RESCISÃO",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "RESCISAO DE FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "RESCISÕES",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "SACOLAS E EMBALAGENS",
+   "grupo": "EMBALAGENS, DESCARTAVEIS, BANDEJAS, ETIQUETAS, BOBINAS...",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "SALARIOS (PLANILHA DONA SILVIA)",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "SALARIOS E ORDENADOS",
+   "grupo": "SALARIOS, DIARIAS, BONIFICAÇÕES...",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "FOLHA DE PAGAMENTO",
+   "fora": false
+  },
+  {
+   "conta": "SEGURANÇA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "SEGURO DE VIDA",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "SEGURO DE VIDA - FUNCIONÁRIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "SEGUROS EMPRESTIMO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "SERASA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "SERVIÇO DE TERCEIROS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "SERVIÇOS ASSISTÊNCIA VENDAS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "SERVICOS DE TERCEIROS - OUTROS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "SERVIÇOS ELETRICOS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "SISTEMA",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "SORVETE, POLPA E GELO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "SORVETES",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "SUÍNO",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "SUÍNOS",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "TARIFA BANCARIA",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TARIFA DE PACOTES E SERVIÇOS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TARIFA PIX",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXA DE CARTÓRIO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXA DE DARC JUCEA",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "TAXA DE DETRAN",
+   "grupo": "IMPOSTOS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "IMPOSTO",
+   "relatorio_geral": "IMPOSTOS",
+   "fora": false
+  },
+  {
+   "conta": "TAXA DE DOC",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXA DE ENTREGA",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXA DE ENTREGA DELIVERY",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXA DE PIX",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXA DE PUBLICIDADE IMPLURB",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXAS DE ABATES DE BOIS",
+   "grupo": "SERVIÇOS TERCERIZADOS E OUTROS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXAS E EMOLUMENTOS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXAS E EMOLUMENTOS DIVERSOS",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TAXA TED/DOC",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TELEFONES",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TEMPERADO",
+   "grupo": "DESPESAS PRODUÇÃO",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "OUTROS",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "TRANSFERENCIA DE PROPRIEDADE",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "TRANSFERENCIA EBTRE CD ( LOJAS)",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "TRANSFERENCIA ENTRE CD (LOJAS)",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "TRANSFERENCIAS ENTRE CD (LOJAS)",
+   "grupo": "FORNECEDOR LOJAS / CD",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "UNIFORME DE FUNCIONARIO EM GERAL",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "UNIFORME DE FUNCIONARIOS",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "USO E CONSUMO",
+   "grupo": "DESPESAS ADM & USO E CONSUMO",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "0",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "UTENSILIOS",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "UTENSILIOS DA CONFEITARIA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "UTENSÍLIOS DE PADARIA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "UTENSILIOS P/ AÇOUGUE",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "UTENSILIOS PARA AÇOUGUE",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "UTENSILIOS PARA COZINHA",
+   "grupo": "DESPESAS LIMPEZA, MANUTENÇÃO, CONSERVAÇAO, REFORMA E OBRA",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  },
+  {
+   "conta": "UTILIDADES",
+   "grupo": "FORNECEDORES",
+   "plano": "ATIVO (COMPRAS)",
+   "classificacao": "PRODUTOS PARA REVENDA",
+   "orcamento": "FORNECEDORES",
+   "relatorio_cd": "FORNECEDORES",
+   "relatorio_geral": "FORNECEDORES (REVENDA)",
+   "fora": false
+  },
+  {
+   "conta": "VALE-TRANSPORTE",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "VALE COMBUSTÍVEL",
+   "grupo": "VEICULOS E COMBUSTIVEIS",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "SERVIÇOS / MANUTENÇÃO",
+   "relatorio_cd": "LOGISTICA",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "VALE TRANSPORTE",
+   "grupo": "DESPESAS RH",
+   "plano": "CUSTO FIXO",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS RH",
+   "relatorio_geral": "DESPESAS RH",
+   "fora": false
+  },
+  {
+   "conta": "VISA CREDITO",
+   "grupo": "DESPESAS FINANCEIRAS",
+   "plano": "CUSTO VARIAVEL",
+   "classificacao": "DESPESAS OPERACIONAIS",
+   "orcamento": "ADMINISTRATIVO / RH",
+   "relatorio_cd": "DESPESAS OPERACIONAIS",
+   "relatorio_geral": "DESPESAS OPERACIONAIS",
+   "fora": false
+  }
+ ]
+}

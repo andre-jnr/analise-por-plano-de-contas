@@ -8,7 +8,7 @@ Painel de análise de custos. Mostra o que foi pago e o que falta pagar, separad
 | **Custos fixos** (`CUSTO FIXO`) | Despesas que se repetem todo mês, vendendo muito ou pouco | salários, aluguel, energia, internet, sistema, vale-transporte |
 | **Ativos (revenda e produção)** (`ATIVO (COMPRAS)`) | Compras de mercadoria para revender e insumos de produção | fornecedores de carnes, FLV, bebidas, frios, transferências do CD, padaria, temperados |
 
-O plano de cada conta contábil vem da planilha `dados/classificação_pagamentos.xlsx`, coluna **PLANO DE CONTAS**. É a mesma planilha do *Relatório gerencial HTML*. A coluna **CLASSIFICAÇÃO** separa PRODUTOS PARA REVENDA de DESPESAS OPERACIONAIS, e a coluna **GRUPO** agrupa as contas parecidas.
+O plano de cada conta contábil vem do **cadastro de contas** (`dados/classificacao.json`), editado na aba **Contas contábeis** do próprio painel. Além do plano, cada conta tem a **classificação** (PRODUTOS PARA REVENDA ou DESPESAS OPERACIONAIS), o **grupo**, que junta contas parecidas, e a marcação **fora do gerencial**.
 
 Os dados vêm ao vivo do SISMOURA, somente leitura.
 
@@ -88,8 +88,35 @@ No topo, escolha o período (mês inicial e final, ou os atalhos 3, 6 e 12 meses
 | **Evolução mensal** | Valor de cada mês e a variação para o mês anterior, por plano, conta, grupo ou fornecedor. Mostra os maiores aumentos e reduções entre dois meses à escolha. |
 | **Semanal** | Pago por semana (segunda a domingo), por plano, conta, grupo ou fornecedor. |
 | **Fornecedores** | Total por fornecedor, número de pagamentos, percentual, média, conta principal, último pagamento e a variação entre dois meses. |
+| **Contas contábeis** (Cadastro) | O cadastro das contas: plano de contas, classificação, grupo e fora do gerencial. Também importa e exporta o cadastro. Veja abaixo. |
 
 Clicar numa conta, num fornecedor, num grupo ou num mês abre a aba **Pagamentos** já filtrada.
+
+O botão **‹** ao lado do nome, no menu lateral, **recolhe o menu**: ficam só os ícones, e o nome de cada aba aparece ao passar o mouse. O painel lembra a escolha.
+
+## Cadastro de contas contábeis
+
+A aba **Contas contábeis** (no fim do menu, em *Cadastro*) lista as contas do cadastro e também as que apareceram nos pagamentos da unidade mas ainda não estão cadastradas (situação **Sem cadastro**).
+
+- **Mudar rápido:** troque o **plano de contas**, a **classificação** ou a marcação **fora do gerencial** direto na tabela. Grava na hora, e todas as abas se atualizam sem consultar o banco de novo.
+- **Editar tudo:** clique na linha para abrir a janela da conta. Nela dá para mudar o nome, o plano, a classificação, o grupo, o orçamento, "para relatório do CD" e "para relatório geral", ou excluir a conta do cadastro (pede um segundo clique).
+- **Nova conta:** o nome tem que ser igual ao do SISMOURA. A comparação ignora maiúsculas, acentos e espaços.
+- **Para classificar:** o cartão e o link "Classificar agora" do aviso amarelo filtram as contas sem cadastro ou sem plano. Os outros cartões filtram por plano e por "fora do gerencial".
+- **Exportar Excel / Exportar JSON:** baixam o cadastro inteiro. O Excel tem as mesmas colunas da antiga planilha (PAGAMENTOS, GRUPO, PLANO DE CONTAS, CLASSIFICAÇÃO, ORÇAMENTO, PARA RELATÓRIO DO CD e PARA RELATÓRIO GERAL), mais FORA DO GERENCIAL. Por isso também serve para atualizar a planilha do *Relatório gerencial HTML*.
+- **Importar:** aceita o `.json` ou o `.xlsx` exportados e também a planilha antiga. Antes de gravar, mostra quantas contas serão incluídas, alteradas e removidas.
+  - **Mesclar:** atualiza e inclui as contas do arquivo e mantém as outras. As colunas que o arquivo não tem não mudam.
+  - **Substituir tudo:** o cadastro fica igual ao arquivo.
+  - Um plano que não seja custo variável, custo fixo ou ativo deixa a conta sem plano, e a prévia avisa.
+
+O cadastro vale para todas as unidades, porque as contas têm o mesmo nome em todos os bancos.
+
+**Segurança dos dados do cadastro**
+- Antes de cada importação, e na primeira alteração de cada dia, o cadastro é copiado para `dados/backups/classificacao_AAAA-MM-DD_HHMMSS.json`. Para voltar atrás, importe um backup com **Substituir tudo**, ou copie o arquivo de volta para `dados/classificacao.json`.
+- Cada alteração fica registrada em `logs/cadastro.log`, com data, IP e o que mudou.
+- Para exigir senha nas alterações, preencha `SENHA_CADASTRO` no `.env`. A tela pede a senha uma vez por sessão do navegador. Sem senha, qualquer pessoa na rede pode alterar.
+- O arquivo é gravado de uma vez (temporário + troca), então nunca fica pela metade. Se alguém editar o JSON na mão, o painel relê sozinho.
+
+**De onde veio o cadastro:** na primeira vez que o painel subiu, o JSON foi criado a partir da planilha `dados/classificação_pagamentos.xlsx` (454 contas). As contas de `CONTAS_FORA` do `.env` foram marcadas como fora do gerencial (13 contas). A planilha não é mais usada e pode ser apagada.
 
 ### Tabelas (como no Excel)
 
@@ -107,8 +134,8 @@ Clicar numa conta, num fornecedor, num grupo ou num mês abre a aba **Pagamentos
 - **Origem:** `Conta_Corrente = 2` → Transferência. Emissão no mesmo mês do pagamento → Mesmo mês. Emissão antes → Meses anteriores (mesma regra do Relatório gerencial).
 - **Variação mês a mês:** cada mês é comparado com o mês anterior. O painel sempre busca também o mês anterior ao período, para o primeiro mês ter com quem comparar (ele aparece como "base"). O **mês em andamento** (marcado com \*) é comparado com o **mesmo período** do mês anterior. Por exemplo, de 1 a 19 de dezembro contra 1 a 19 de novembro.
 - **Cores da variação:** custo que **sobe** aparece em vermelho (▲) e custo que **cai** em verde (▼).
-- **Conta sem plano:** uma conta que não está na planilha de classificação entra como **NÃO CLASSIFICADO**. Ela aparece em *Todos*, e um aviso amarelo lista essas contas. Para corrigir, inclua a conta na planilha. Ela é relida sozinha quando é salva.
-- **Contas fora do gerencial:** as contas de `CONTAS_FORA` no `.env` (empréstimos, compra de imóvel, distribuição de sócios...) ficam escondidas. A chave **Incluir contas fora do gerencial** mostra essas contas. A lista inicial é a mesma do Relatório gerencial.
+- **Conta sem plano:** uma conta sem plano no cadastro (ou fora dele) entra como **NÃO CLASSIFICADO**. Ela aparece em *Todos*, e um aviso amarelo lista essas contas, com o link **Classificar agora**.
+- **Contas fora do gerencial:** as contas marcadas como **fora do gerencial** no cadastro (empréstimos, compra de imóvel, distribuição de sócios...) ficam escondidas. A chave **Incluir contas fora do gerencial** mostra essas contas.
 
 ## Ajustes no `.env`
 
@@ -116,8 +143,9 @@ Clicar numa conta, num fornecedor, num grupo ou num mês abre a aba **Pagamentos
 | --- | --- | --- |
 | `PORT` | Porta do sistema | 3017 |
 | `LOJAS` | Unidades exibidas (veja acima) | `moradadosol` |
-| `PLANILHA_CLASSIFICACAO` | Caminho da planilha de classificação | `dados/classificação_pagamentos.xlsx` |
-| `CONTAS_FORA` | Contas fora do gerencial, separadas por `;` | lista do Relatório gerencial |
+| `ARQUIVO_CONTAS` | Arquivo do cadastro de contas | `dados/classificacao.json` |
+| `SENHA_CADASTRO` | Senha para alterar o cadastro pela tela (opcional) | vazia (sem senha) |
+| `CONTAS_FORA` | Só ao criar o cadastro pela primeira vez: contas fora do gerencial, separadas por `;` | lista do Relatório gerencial |
 | `MESES_PADRAO` | Meses que a tela abre (contando o atual) | 3 |
 | `MESES_MAX` | Maior período que dá para pedir de uma vez | 24 |
 | `CACHE_MINUTOS` | Por quanto tempo reaproveitar a última consulta. O botão ⟳ busca de novo na hora | 10 |
@@ -130,14 +158,16 @@ app.py                    rotas, cache, exportação e inicialização
 backend/config.py         leitura do .env (unidades, porta, ajustes)
 backend/banco.py          conexão somente leitura (READ UNCOMMITTED + rollback)
 backend/consultas.py      SQL das contas pagas e em aberto
-backend/classificacao.py  leitura da planilha de classificação (relida quando é salva)
+backend/cadastro.py       cadastro das contas: leitura, gravação, importação e exportação
 backend/exportar.py       geração do .xlsx das tabelas
-dados/                    classificação_pagamentos.xlsx
+dados/classificacao.json  cadastro das contas contábeis (backups em dados/backups/)
+logs/cadastro.log         registro das alterações do cadastro
 web/                      página (HTML, CSS e JS). É a única pasta entregue ao navegador
+web/js/cadastro.js        aba Contas contábeis
 ```
 
 ## Segurança
 
-- Só a pasta `web/` é servida. O `.env`, a planilha e o código respondem 404.
+- Só a pasta `web/` é servida. O `.env`, o cadastro e o código respondem 404 (o cadastro sai só pelas rotas de exportação).
 - As mensagens de erro mostram só o motivo resumido, sem servidor, banco ou usuário.
-- O painel não tem login. Mantenha-o só na rede interna (regra 5 das orientações).
+- O painel não tem login. Mantenha-o só na rede interna (regra 5 das orientações). Para proteger o cadastro, use `SENHA_CADASTRO`.

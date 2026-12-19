@@ -13,13 +13,14 @@
   ];
   const PLANO = Object.fromEntries(PLANOS.map((p) => [p.chave, p]));
   const TODOS = "TODOS";
-  const ABAS = ["visao", "pagamentos", "resumo", "apagar", "evolucao", "semanal", "fornecedores"];
+  const ABAS = ["visao", "pagamentos", "resumo", "apagar", "evolucao", "semanal", "fornecedores", "contas"];
 
   const S = {
     config: null, unidade: null, inicio: null, fim: null,
     dados: null, pagos: [], abertos: [], meses: [], hoje: null, mesAtual: null,
     plano: localStorage.getItem("plano") || "CUSTO VARIAVEL",
     incluirFora: localStorage.getItem("incluirFora") === "1",
+    contas: new Map(), // cadastro das contas contábeis: nome normalizado -> conta
     aba: "visao", evolucaoPor: "conta", semanalPor: "plano", comparar: null,
   };
   const $ = (sel) => document.querySelector(sel);
@@ -61,11 +62,41 @@
     return soma(doAnt);
   }
 
+  // ------------------------------------------------------------------ cadastro das contas
+  /** Mesma regra do servidor: maiúsculas, sem acentos e sem espaços. */
+  const chaveConta = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, "").toUpperCase();
+
+  function definirCadastro(lista) {
+    S.contas = new Map(lista.map((c) => [chaveConta(c.conta), c]));
+  }
+
+  /** Aplica o cadastro (plano, classificação, grupo, fora do gerencial) em cada pagamento e título. */
+  function classificar() {
+    for (const l of [...S.pagos, ...S.abertos]) {
+      const c = S.contas.get(chaveConta(l.conta));
+      l.plano = (c && c.plano) || "NÃO CLASSIFICADO";
+      l.classificacao = (c && c.classificacao) || "SEM CLASSIFICAÇÃO";
+      l.grupo = (c && c.grupo) || "SEM GRUPO";
+      l.fora = !!(c && c.fora);
+      l.cadastrada = !!c;
+    }
+  }
+
+  /** Chamado pela aba Contas contábeis depois de uma alteração: refaz as contas de todas as abas. */
+  function aoMudarCadastro({ redesenharContas = true } = {}) {
+    classificar();
+    renderTudo({ menos: redesenharContas ? null : "contas" });
+  }
+
   // ------------------------------------------------------------------ carga
   async function iniciar() {
     aplicarTema(localStorage.getItem("tema") || "claro");
+    aplicarMenu(localStorage.getItem("menuRecolhido") === "1");
     try {
-      S.config = await api("/api/config");
+      const [config, contas] = await Promise.all([api("/api/config"), api("/api/contas")]);
+      S.config = config;
+      definirCadastro(contas.contas);
+      S.contasAtualizadas = window.Cadastro.horario(contas.atualizadoEm);
     } catch (e) {
       mostrarErro(e.message);
       return;
@@ -88,8 +119,10 @@
 
     ligarEventos();
     montarTabelas();
+    window.Cadastro.iniciar(Painel);
     trocarAba((location.hash || "#visao").slice(1), false);
     await carregar();
+    if (!S.dados && S.aba === "contas") window.Cadastro.render();
   }
 
   async function carregar(atualizar = false) {
@@ -131,6 +164,7 @@
       o.dias = Math.round((parseISO(o.vencimento) - parseISO(S.hoje)) / 864e5);
       return o;
     });
+    classificar();
     $("#unidade-nome").textContent = d.unidade.nome;
     document.title = `Pagamentos por plano de contas · ${d.unidade.nome}`;
     const hora = new Date(d.atualizadoEm).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
@@ -179,6 +213,11 @@
       if (S.dados) renderTudo();
     });
     $("#menu-lateral").addEventListener("click", () => document.body.classList.toggle("menu-aberto"));
+    $("#btn-recolher").addEventListener("click", () => {
+      const recolher = !document.body.classList.contains("menu-recolhido");
+      localStorage.setItem("menuRecolhido", recolher ? "1" : "0");
+      aplicarMenu(recolher);
+    });
     document.addEventListener("click", (e) => {
       const b = e.target.closest("[data-evolucao-por]");
       if (b) { S.evolucaoPor = b.dataset.evolucaoPor; renderEvolucao(); }
@@ -188,6 +227,15 @@
     document.addEventListener("change", (e) => {
       if (e.target.matches(".sel-comparar")) { S.comparar = e.target.value; renderEvolucao(); renderFornecedores(); }
     });
+  }
+
+  /** Menu lateral recolhido: só os ícones (o nome aparece ao passar o mouse). */
+  function aplicarMenu(recolhido) {
+    document.body.classList.toggle("menu-recolhido", recolhido);
+    const b = $("#btn-recolher");
+    b.setAttribute("aria-label", recolhido ? "Expandir o menu" : "Recolher o menu");
+    b.title = recolhido ? "Expandir o menu" : "Recolher o menu";
+    b.setAttribute("aria-expanded", String(!recolhido));
   }
 
   function aplicarTema(t) {
@@ -212,6 +260,7 @@
     $("#titulo-aba").textContent = document.querySelector(`.nav-item[data-aba="${aba}"] span`).textContent;
     window.Graficos.esconderDica();
     if (S.dados) renderAba(aba);
+    else if (aba === "contas" && S.config) window.Cadastro.render(); // o cadastro abre mesmo sem o banco
   }
 
   /** Abre a aba Pagamentos já filtrada (ex.: {fornecedor: ["X"]}). */
@@ -224,7 +273,7 @@
 
   // ------------------------------------------------------------------ desenho geral
   const sujo = new Set();
-  function renderTudo() {
+  function renderTudo({ menos = null } = {}) {
     document.querySelectorAll(".plano-opcao").forEach((b) => {
       const ativo = b.dataset.plano === S.plano;
       b.classList.toggle("ativo", ativo);
@@ -233,7 +282,7 @@
     document.documentElement.style.setProperty("--plano-atual", corAtual());
     $("#subtitulo-plano").textContent = `${nomePlano()} · ${rotuloMes(S.inicio, true)} a ${rotuloMes(S.fim, true)}`;
     renderAlertas();
-    ABAS.forEach((a) => sujo.add(a));
+    ABAS.forEach((a) => { if (a !== menos) sujo.add(a); });
     renderAba(S.aba);
   }
 
@@ -241,7 +290,8 @@
     if (!sujo.has(aba)) return;
     sujo.delete(aba);
     ({ visao: renderVisao, pagamentos: renderPagamentos, resumo: renderResumo, apagar: renderAPagar,
-      evolucao: renderEvolucao, semanal: renderSemanal, fornecedores: renderFornecedores })[aba]();
+      evolucao: renderEvolucao, semanal: renderSemanal, fornecedores: renderFornecedores,
+      contas: () => window.Cadastro.render() })[aba]();
   }
 
   function renderAlertas() {
@@ -251,8 +301,9 @@
     const lista = [...sem.values()].sort((a, b) => b.total - a.total);
     el.innerHTML = `<div class="alerta">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 21h22L12 2Zm0 6 .1 7h-.2L12 8Zm-1 9h2v2h-2v-2Z"/></svg>
-      <div><b>${lista.length} conta${lista.length > 1 ? "s" : ""} contábe${lista.length > 1 ? "is" : "l"} sem plano de contas na planilha de classificação</b>
+      <div><b>${lista.length} conta${lista.length > 1 ? "s" : ""} contábe${lista.length > 1 ? "is" : "l"} sem plano de contas no cadastro</b>
       (${fmtMoeda(soma(lista, (x) => x.total))} no período). Elas aparecem como "Não classificado" em <i>Todos</i>.
+      <a href="#contas" class="alerta-acao" data-sem-plano>Classificar agora →</a>
       <span class="alerta-lista">${lista.slice(0, 8).map((x) => `${esc(x.chave)} (${fmtCompacto(x.total)})`).join(" · ")}${lista.length > 8 ? " …" : ""}</span></div></div>`;
   }
 
@@ -786,6 +837,12 @@
       kpi({ rotulo: "Média por fornecedor", valor: grupos.length ? fmtCompacto(total / grupos.length) : "–", sub: "no período" }),
     ].join("");
   }
+
+  // usado pela aba Contas contábeis (cadastro.js)
+  const Painel = {
+    S, PLANOS, PLANO, cor, chaveConta, definirCadastro, aoMudarCadastro, doPeriodo, irParaPagamentos,
+    periodoTexto: () => `${rotuloMes(S.inicio, true)} a ${rotuloMes(S.fim, true)}`,
+  };
 
   document.addEventListener("DOMContentLoaded", iniciar);
 })();

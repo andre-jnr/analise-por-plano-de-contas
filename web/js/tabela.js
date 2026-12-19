@@ -67,7 +67,8 @@
     }
 
     // ---------------------------------------------------------- API
-    definir(linhas, colunas) {
+    /** manterPagina: continua na mesma página (ex.: depois de editar uma linha). */
+    definir(linhas, colunas, { manterPagina = false } = {}) {
       if (colunas) {
         this.colunas = colunas;
         const chaves = new Set(colunas.map((c) => c.chave));
@@ -76,7 +77,7 @@
       }
       this.linhas = linhas || [];
       this._textos = new WeakMap(); // texto de busca de cada linha
-      this.pagina = 0;
+      if (!manterPagina) this.pagina = 0;
       this.render();
     }
 
@@ -147,6 +148,7 @@
         if (th) this._ordenar(th.dataset.chave);
       });
       this.tbody.addEventListener("click", (e) => {
+        if (e.target.closest("select, input, button, a, label")) return; // controles dentro da célula
         const tr = e.target.closest("tr[data-i]");
         if (tr && this.o.aoClicar) this.o.aoClicar(this._pagina[Number(tr.dataset.i)]);
       });

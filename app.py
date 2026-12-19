@@ -6,6 +6,7 @@ Dados ao vivo do SISMOURA (somente leitura) das unidades listadas em LOJAS no .e
   python app.py --producao  -> servidor da empresa: Waitress, aceita acesso da rede
   python app.py --testar    -> testa a conexão com o banco de cada unidade (diagnóstico)
 """
+import hmac
 import json
 import logging
 import socket
@@ -17,9 +18,10 @@ from urllib.parse import quote
 
 from flask import Flask, Response, request, send_from_directory
 
-from backend import classificacao, consultas, exportar
+from backend import cadastro, consultas, exportar
 from backend.banco import Conexao, ErroBanco
-from backend.config import CACHE_MINUTOS, MESES_MAX, MESES_PADRAO, PORTA, RAIZ, UNIDADES, UNIDADES_POR_ID
+from backend.config import (CACHE_MINUTOS, MESES_MAX, MESES_PADRAO, PORTA, RAIZ, SENHA_CADASTRO, UNIDADES,
+                            UNIDADES_POR_ID)
 
 PORTA_OCUPADA = 3
 WEB = RAIZ / "web"
@@ -101,6 +103,7 @@ def api_config():
         "periodoPadrao": {"inicio": soma_meses(atual, -(MESES_PADRAO - 1)).isoformat()[:7], "fim": atual.isoformat()[:7]},
         "mesesMax": MESES_MAX,
         "hoje": hoje.isoformat(),
+        "cadastroComSenha": bool(SENHA_CADASTRO),
     })
 
 
@@ -117,13 +120,6 @@ def api_dados():
     meses = (fim.year - ini.year) * 12 + fim.month - ini.month + 1
     if meses > MESES_MAX:
         return _json({"erro": f"Período muito longo (máximo de {MESES_MAX} meses)."}, 400)
-
-    try:
-        mudou = classificacao.atualizar()
-    except classificacao.ErroPlanilha as e:
-        return _json({"erro": f"Problema na planilha de classificação: {e}."}, 500)
-    if mudou:
-        _cache.clear()
 
     # busca também o mês anterior ao período: é a base da variação do primeiro mês
     base = soma_meses(ini, -1)
@@ -161,6 +157,72 @@ def api_exportar():
     nome = exportar.nome_arquivo(d.get("arquivo") or d.get("titulo"))
     return Response(conteudo, mimetype="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
                     headers={"Content-Disposition": f"attachment; filename*=UTF-8''{quote(nome)}"})
+
+
+# ------------------------------------------------------------------
+# Cadastro das contas contábeis (dados/classificacao.json)
+# ------------------------------------------------------------------
+XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+
+
+def _senha_ok():
+    """Com SENHA_CADASTRO no .env, as alterações exigem a senha (cabeçalho X-Senha-Cadastro)."""
+    if not SENHA_CADASTRO:
+        return True
+    enviada = request.headers.get("X-Senha-Cadastro", "")
+    return hmac.compare_digest(enviada.encode("utf-8"), SENHA_CADASTRO.encode("utf-8"))
+
+
+def _alteracao(funcao):
+    if not _senha_ok():
+        return _json({"erro": "Senha do cadastro incorreta.", "senha": True}, 401)
+    try:
+        return funcao()
+    except cadastro.ErroCadastro as e:
+        return _json({"erro": f"{str(e)[:1].upper()}{str(e)[1:]}."}, 400)
+
+
+@app.get("/api/contas")
+def api_contas():
+    try:
+        return _json(cadastro.lista())
+    except cadastro.ErroCadastro as e:
+        return _json({"erro": str(e)}, 500)
+
+
+@app.post("/api/contas")
+def api_contas_salvar():
+    d = request.get_json(silent=True) or {}
+    return _alteracao(lambda: _json({"conta": cadastro.salvar(d, request.remote_addr)}))
+
+
+@app.post("/api/contas/excluir")
+def api_contas_excluir():
+    d = request.get_json(silent=True) or {}
+    return _alteracao(lambda: (cadastro.excluir(d.get("conta"), request.remote_addr), _json({"ok": True}))[1])
+
+
+@app.get("/api/contas/exportar")
+def api_contas_exportar():
+    data = time.strftime("%Y-%m-%d")
+    if request.args.get("formato") == "xlsx":
+        conteudo, nome, tipo = cadastro.exportar_xlsx(), f"classificacao_contas_{data}.xlsx", XLSX
+    else:
+        conteudo, nome, tipo = cadastro.exportar_json(), f"classificacao_contas_{data}.json", "application/json"
+    return Response(conteudo, mimetype=tipo, headers={"Content-Disposition": f"attachment; filename*=UTF-8''{quote(nome)}"})
+
+
+@app.post("/api/contas/importar")
+def api_contas_importar():
+    arq = request.files.get("arquivo")
+    if not arq:
+        return _json({"erro": "Escolha um arquivo .json ou .xlsx."}, 400)
+    conteudo = arq.read()
+    if len(conteudo) > 10 * 1024 * 1024:
+        return _json({"erro": "Arquivo grande demais (máximo de 10 MB)."}, 400)
+    modo = request.form.get("modo", "mesclar")
+    previa = request.form.get("confirmar") != "1"
+    return _alteracao(lambda: _json(cadastro.importar(conteudo, arq.filename, modo, previa, request.remote_addr)))
 
 
 def _com_conexao(unidade, funcao, *args):
@@ -210,9 +272,9 @@ def main():
         if not u["configurada"]:
             log.warning("A unidade %s está incompleta no .env (servidor, banco, usuário ou senha).", u["id"])
     try:
-        classificacao.atualizar()
-    except classificacao.ErroPlanilha as e:
-        log.warning("Planilha de classificação: %s", e)
+        cadastro.carregar()
+    except cadastro.ErroCadastro as e:
+        log.warning("Cadastro de contas: %s", e)
 
     if not _porta_livre(PORTA):
         log.error("A porta %s já está em uso. Feche o outro programa ou ajuste PORT no .env.", PORTA)
